@@ -9,39 +9,158 @@
 # Reviewed boundaries:
 # - 2014-08-22
 # - 2017-05-24
+#
+# Visits with nothing recorded about the probe (approach decided 2026-12-14):
+# - HygroClip cell blue, orange or red in Equipment fieldwork.xlsx (replacement planned):
+#   counted as an instrument change, LOW confidence, not confirmed by a maintenance record.
+# - HygroClip cell green (functional): instrument kept unchanged.
+# - Visits in 2011 or earlier: not turned into instrument changes.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2014-08-22
+#  - added 2012-08-17 (high)
+#  - added 2013-08-15 (high)
+#  - added 2015-08-23 (high)
+#  - added 2019-08-30 (medium)
+#  - removed split 2017-08-24 (planned only; one split in 2017, 2026-12-15)
 
 [[sensor]]
-name = "instrument_1"
+name = "hygroclip_2008_2012"
+former_name = "instrument_1"
 
 #  - CSV data-start boundary only.
 installation_date = "2008-08-07"
-decommission_date = "2014-08-22"
+decommission_date = "2012-08-17" # see next entry
 
-instrument_type = "NA"
+instrument_type = "Rotronic HygroClip" # as recorded for 2014-08-22
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000 (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "QAS_U_hour.csv"
 parsing_confidence = "csv_data_start_reviewed"
 
 
 [[sensor]]
-name = "instrument_2"
-
-installation_date = "2014-08-22"
-decommission_date = "2017-05-24"
-
-instrument_type = "Temperature/humidity assembly"
+name = "hygroclip_2012_2013"
+former_name = "documented_2012-08-17"
+installation_date = "2012-08-17"
+decommission_date = "2013-08-15" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000 (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "documented"
 serial_number = "NA"
-source_file = "maintenance sheets/QAS_U_2014.pdf"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Install year in Equipment fieldwork.xlsx, day taken from the visit log"
+
+
+[[sensor]]
+# Split on 2014-08-22 removed: Workbook 2015: probe still the 2013 one (the 2014 form itself is ambiguous). [sources of the removed entry: maintenance sheets/QAS_U_2014.pdf]
+name = "hygroclip_2013_2015"
+former_name = "documented_2013-08-15"
+installation_date = "2013-08-15"
+decommission_date = "2015-08-23" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000 (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Install year in Equipment fieldwork.xlsx, day taken from the visit log"
+
+
+[[sensor]]
+name = "hygroclip_2015_2016"
+former_name = "documented_2015-08-23"
+installation_date = "2015-08-23"
+decommission_date = "2016-08-11" # planned replacement, see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000 (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Install year in Equipment fieldwork.xlsx, day taken from the visit log"
+
+
+[[sensor]]
+name = "hygroclip_2016_2017"
+former_name = "planned_2016-08-11"
+installation_date = "2016-08-11" # planned replacement, not confirmed
+decommission_date = "2017-05-24"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000 (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "planned"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_planned_replacement_not_confirmed"
+boundary_reason = "HygroClip replacement planned in Equipment fieldwork.xlsx (orange: unknown, buy or take from pool) for the visit of 2016-08-11; nothing recorded on site, so not confirmed"
+
+
+[[sensor]]
+name = "hygroclip_2017_2018"
+former_name = "instrument_3"
+
+installation_date = "2017-05-24"
+decommission_date = "2018-08-31" # see next entry. The planned 2017-08-24 split was removed 2026-12-15 (double split in 2017; the 2017-05-24 sheet is the documented one)
+
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000 (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
+serial_number = "NA"
+source_file = "maintenance sheets/QAS_U_2017.pdf"
 parsing_confidence = "reviewed_date"
 
 
 [[sensor]]
-name = "instrument_3"
-
-installation_date = "2017-05-24"
-decommission_date = "NA"
-
-instrument_type = "Temperature/humidity assembly"
+name = "hygroclip_2018_2019"
+former_name = "planned_2018-08-31"
+installation_date = "2018-08-31" # planned replacement, not confirmed
+decommission_date = "2019-08-30" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000 (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "planned"
 serial_number = "NA"
-source_file = "maintenance sheets/QAS_U_2017.pdf"
-parsing_confidence = "reviewed_date"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_planned_replacement_not_confirmed"
+boundary_reason = "HygroClip replacement planned in Equipment fieldwork.xlsx (orange: unknown, buy or take from pool) for the visit of 2018-08-31; nothing recorded on site, so not confirmed"
+
+
+[[sensor]]
+name = "hygroclip_2019_2022"
+former_name = "documented_2019-08-30"
+installation_date = "2019-08-30"
+decommission_date = "2022-08-31" # planned replacement, see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000 (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "medium_assembly_changed_probe_field_empty"
+boundary_reason = "Rotronic assembly changed in 2019 per Equipment fieldwork.xlsx but the HygroClip field was left empty; counted as a probe change (decision of 2026-12-14)"
+
+
+[[sensor]]
+name = "hygroclip_2022_2023"
+former_name = "planned_2022-08-31"
+installation_date = "2022-08-31" # planned replacement, not confirmed
+decommission_date = "2023-08-31" # v2 station taken down
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000 (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "planned"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_planned_replacement_not_confirmed"
+boundary_reason = "HygroClip replacement planned in Equipment fieldwork.xlsx (blue: routine replacement) for the visit of 2022-08-31; nothing recorded on site, so not confirmed"
+
+# v2 station taken down on 2023-08-31 (Station and Instrument Status.xlsx / PROMICE_maintenance.xlsx); open end date closed on 2026-12-15 (decision of 2026-12-15). Any v3 sensor belongs in QAS_Uv3.toml.

@@ -1,0 +1,53 @@
+# ZAC_L (v2), previously called ZAK_M: the position on the 2012 sheet matches the lower site (confirmed 2026-12-14).
+# Maintenance sheets and older records use the name ZAK_M.
+# Separate station from ZAC_Lv3.
+#
+# ZAK_M relative-humidity instrument periods
+#
+# Sources reviewed:
+# - ZAK_M_2012.pdf
+# - ZAK_M_2013.pdf
+# - ZAK_M_2015.pdf
+#
+# ZAK_M_2012 records a visit on 2012-04-05 and documents
+# that the HygroClip was swapped.
+#
+# ZAK_M_2013 records maintenance on 2013-04-30 but does
+# not clearly document an RH/T replacement.
+#
+# ZAK_M_2015 contains multiple maintenance forms and conflicting
+# OCR date readings. Therefore, the exact 2015 RH/T replacement
+# date requires manual verification before use as a confirmed boundary.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - moved 2012-04-05 -> 2012-04-15
+#  - added 2015-04-20 (high)
+
+[[sensor]]
+name = "hygroclip_2012_2015"
+former_name = "instrument_1"
+installation_date = "2012-04-15" # was 2012-04-05
+decommission_date = "2015-04-20" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
+serial_number = "60687675"
+source_file = "maintenance sheets/ZAK_M_2012.pdf"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: sheet ZAK_M_2012. Check the day on the sheet"
+
+[[sensor]]
+name = "hygroclip_2015_now"
+former_name = "documented_2015-04-20"
+installation_date = "2015-04-20"
+decommission_date = "NA"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "maintenance sheets/ZAK_M_2015.pdf"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: sheet ZAK_M_2015"

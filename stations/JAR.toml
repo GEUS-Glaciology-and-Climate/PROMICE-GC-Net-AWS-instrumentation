@@ -15,13 +15,22 @@
 # dated RH/T replacement boundary is established.
 #
 # Therefore no unsupported 2025 JAR boundary is introduced.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2022-08-03
 
 [[sensor]]
-name = "instrument_1"
-installation_date = "2022-08-03"
+# Split on 2022-08-03 removed: Sheet: HygroClip N; workbook keeps 2020 through 2025. [sources of the removed entry: maintenance sheets/JAR_2022.pdf; maintenance sheets/JAR_2025.pdf; maintenance sheets/JAR_2025_2.pdf]
+name = "lufft_2021_now"
+former_name = "unrecorded_1"
+installation_date = "2021-05-26" # data start
 decommission_date = "NA"
-instrument_type = "Temperature/humidity assembly"
+instrument_type = "OTT Lufft" # as recorded for 2022-08-03
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "unrecorded"
 serial_number = "NA"
-source_file = "maintenance sheets/JAR_2022.pdf; maintenance sheets/JAR_2025.pdf; maintenance sheets/JAR_2025_2.pdf"
-parsing_confidence = "exact_maintenance_sheet_date; later_JAR_specific_RH_boundary_unresolved"
-boundary_reason = "JAR_2022.pdf records the new JAR/JAR-U v3 station and temperature/humidity instrumentation on 2022-08-03; no independently explicit later JAR-specific RH/T replacement date is established by the reviewed 2025 reports"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"

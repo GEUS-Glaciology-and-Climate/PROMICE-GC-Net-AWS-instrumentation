@@ -2,21 +2,24 @@
 #
 # Source:
 # - maintenance sheets/SWC_2022.pdf
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2021-09-01
+#  - removed split 2022-08-02
 
 [[sensor]]
-name = "instrument_1"
-station_id = "SWC"
-
-# Source: SWC_2022.pdf
-# Maintenance date: 2022-08-02
-# Existing SWC-old RH/T assembly was not marked as replaced.
-installation_date = "2022-08-02"
-
-# No exact later replacement boundary for this specific SWC unit
-# is established by the reviewed records.
+# Split on 2022-08-02 removed: Sheet: HygroClip N; workbook keeps 2020 through 2025. [sources of the removed entry: maintenance sheets/SWC_2022.pdf]
+# Split on 2021-09-01 removed: Workbook keeps year 2020 through 2025.
+name = "lufft_2020_now"
+former_name = "unrecorded_1"
+installation_date = "2020-08-08" # data start
 decommission_date = "NA"
-
-instrument_type = "Temperature/humidity assembly"
+instrument_type = "OTT Lufft" # as recorded for 2022-08-02
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "unrecorded"
 serial_number = "NA"
-source_file = "maintenance sheets/SWC_2022.pdf"
-parsing_confidence = "exact_maintenance_sheet_date; no_verified_RH_replacement"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"

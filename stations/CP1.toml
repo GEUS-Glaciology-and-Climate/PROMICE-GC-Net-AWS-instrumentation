@@ -22,62 +22,99 @@
 # separate overlapping RH/T cloud structures. These inferred boundaries
 # are not confirmed physical instrument replacement dates.
 #
-# 2023-06-19 is not used as a confirmed RH replacement boundary because
-# RH replacement is not clearly confirmed on the maintenance sheet.
+# 2023-06-19: the maintenance sheet does not confirm the replacement (Replaced column blank),
+# but the CP1 2023 field report says both Lufft and both SR50 were changed as planned,
+# so 2023-06-19 is a documented RH replacement boundary (decision of 2026-12-15).
 #
 # The 2025 visit is not used as a confirmed RH replacement boundary
 # because the exact visit date could not be reliably established.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2023-05-25
+#  - removed split 2023-06-15 (the real 2023-06-19 split was kept and confirmed on 2026-12-15)
+#  - removed split 2025-05-08 (same visit as 2025-05-09)
+#  - moved 2025-05-25 -> 2025-05-09
 
 [[sensor]]
-name = "instrument_1"
+name = "lufft_2021_2022"
+former_name = "instrument_1"
 installation_date = "2021-06-17"
 decommission_date = "2022-06-15"
-instrument_type = "NA"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "CP1_2021.pdf; CP1_2022.pdf"
 parsing_confidence = "installation_data_start_not_physical_installation; decommission_exact_maintenance_sheet_date"
 
 [[sensor]]
-name = "instrument_2"
+# Splits on 2023-06-15 and 2023-05-25 removed: same visit as 2023-06-19.
+name = "lufft_2022_2023"
+former_name = "instrument_2"
 installation_date = "2022-06-15"
-decommission_date = "2023-05-25" # inferred analytical boundary; not confirmed physical instrument change
-instrument_type = "Lufft"
+decommission_date = "2023-06-19" # see next entry
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "CP1_2022.pdf; CP1_2023.jpg; CP1_2023_2.jpg; CP1_2024.pdf"
 parsing_confidence = "installation_exact_maintenance_sheet_date; decommission_inferred_review_required"
 
 [[sensor]]
-name = "instrument_2a"
-installation_date = "2023-06-15" # inferred analytical boundary; not confirmed physical instrument change
+# Added 2026-12-15 (user confirmation, CP1 2023 field report): "We changed the 2 SR50s and 2 Lufft as planned."
+# The 2023-06-19 maintenance sheet has the Replaced column blank and the Equipment fieldwork_GC-Net workbook still shows 2022, but the field report overrides both.
+name = "lufft_2023_2024"
+former_name = "instrument_2a"
+installation_date = "2023-06-19"
 decommission_date = "2024-05-25"
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "CP1_2022.pdf; CP1_2023.jpg; CP1_2023_2.jpg; CP1_2024.pdf"
-parsing_confidence = "installation_inferred_review_required; decommission_exact_maintenance_sheet_date"
+source_file = "maintenance sheets/CP1_2023.jpg; maintenance sheets/CP1_2023_2.jpg; CP1 2023 field report"
+parsing_confidence = "high_documented_change"
+boundary_reason = "CP1 2023 field report: both Lufft (and both SR50) changed as planned; sheet shows assemblies shipped Y, Replaced column left blank"
 
 [[sensor]]
-name = "instrument_3"
+name = "lufft_2024_2025"
+former_name = "instrument_3"
 installation_date = "2024-05-25"
-decommission_date = "2025-05-08" # inferred analytical boundary; not confirmed physical instrument change
-instrument_type = "Lufft"
+decommission_date = "2025-05-09" # see next entry
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "CP1_2024.pdf; CP1_2025.pdf; CP1_2026.docx"
 parsing_confidence = "installation_exact_maintenance_sheet_date; decommission_inferred_review_required"
 
 [[sensor]]
-name = "instrument_3a"
-installation_date = "2025-05-25" # inferred analytical boundary; not confirmed physical instrument change
+name = "lufft_2025_2026"
+former_name = "instrument_3a"
+installation_date = "2025-05-09" # was 2025-05-25
 decommission_date = "2026-05-08"
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "CP1_2024.pdf; CP1_2025.pdf; CP1_2026.docx"
-parsing_confidence = "installation_inferred_review_required; decommission_exact_maintenance_sheet_date"
+source_file = "maintenance sheets/CP1_2025.pdf"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: maintenance sheet. Duplicate of the 2025-05-08 split; one visit only"
 
 [[sensor]]
-name = "instrument_4"
+name = "lufft_2026_now"
+former_name = "instrument_4"
 installation_date = "2026-05-08"
 decommission_date = "NA"
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "CP1_2026.docx"
 parsing_confidence = "installation_exact_maintenance_sheet_date; currently_installed"

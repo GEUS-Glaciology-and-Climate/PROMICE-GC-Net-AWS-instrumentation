@@ -4,10 +4,14 @@
 # - maintenance sheets/KPC_Lv3_2022.pdf
 
 [[sensor]]
-name = "instrument_1"
+name = "lufft_2022_now"
+former_name = "instrument_1"
 installation_date = "2022-05-28"
 decommission_date = "NA"
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/KPC_Lv3_2022.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"

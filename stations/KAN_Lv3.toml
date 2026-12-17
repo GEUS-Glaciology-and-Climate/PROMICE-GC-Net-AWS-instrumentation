@@ -2,39 +2,60 @@
 #
 # All dates below are analytical year-wise diagnostic boundaries only.
 # They are not verified physical RH sensor replacement dates.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - moved 2024-01-01 -> 2024-08-23
 
 [[sensor]]
-name = "instrument_1"
+name = "lufft_2023_2024"
+former_name = "instrument_1"
 installation_date = "2023-01-01" # diagnostic start; exact RH installation date not verified
-decommission_date = "2024-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+decommission_date = "2024-08-23" # see next entry
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "KAN_Lv3_hour.csv"
 parsing_confidence = "diagnostic_boundary_not_physically_verified"
 
 [[sensor]]
-name = "instrument_1a"
-installation_date = "2024-01-01" # year-wise diagnostic boundary; physical instrument change not verified
+name = "lufft_2024_2025"
+former_name = "instrument_1a"
+installation_date = "2024-08-23" # was 2024-01-01
 decommission_date = "2025-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "KAN_Lv3_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Install year in Equipment fieldwork.xlsx, day taken from the visit log. Lufft year 2024"
 
 [[sensor]]
-name = "instrument_1b"
+name = "lufft_2025_2026"
+former_name = "instrument_1b"
 installation_date = "2025-01-01" # year-wise diagnostic boundary; physical instrument change not verified
 decommission_date = "2026-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "KAN_Lv3_hour.csv"
 parsing_confidence = "diagnostic_boundary_not_physically_verified"
 
 [[sensor]]
-name = "instrument_1c"
+name = "lufft_2026_now"
+former_name = "instrument_1c"
 installation_date = "2026-01-01" # year-wise diagnostic boundary; physical instrument change not verified
 decommission_date = "NA"
-instrument_type = "NA"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "KAN_Lv3_hour.csv"
 parsing_confidence = "diagnostic_boundary_not_physically_verified"

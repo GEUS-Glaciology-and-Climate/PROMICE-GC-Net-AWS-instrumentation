@@ -1,87 +1,93 @@
-# LYN_T diagnostic RH instrument periods
+# LYN_L relative-humidity instrument periods
 #
-# IMPORTANT:
-# All dates below are inferred diagnostic boundaries.
-# They are NOT verified physical RH instrument-change dates.
-# These diagnostic boundaries require review.
+# Rewritten 2026-12-15 on the user's instruction (old version: yearly 1 January boundaries).
+# - The first period starts at the first raw data (2019-06-27), not 2018-01-01.
+# - The split of 2020-01-01 was removed (no instrument change in 2020).
+# - Yearly 1 January boundaries were moved to plausible late-summer visit dates. Dates marked "day assumed" are guesses (20 August),
+#   not documented visit dates. No maintenance sheet exists for LYN_L.
+# - The assumed 2026-08-20 split was removed on 2026-12-15 (user decision): the last period is open.
+# - These are NOT verified physical instrument-change dates; review required.
+#
+[[sensor]]
+name = "hygroclip_2019_2021"
+former_name = "instrument_1"
+installation_date = "2019-06-27"
+decommission_date = "2021-08-20"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
+serial_number = "NA"
+source_file = "LYN_L_2019_2022_raw.dat; LYN_L_2022_2025_raw.dat"
+parsing_confidence = "low_guessed_date"
+boundary_reason = "Data start (raw logger file starts 2019-06-27). The 2019-01-01 and 2020-01-01 boundaries were removed"
 
 [[sensor]]
-name = "instrument_1"
-installation_date = "2018-01-01" # inferred from overlapping RH/T cloud structures; review required
-decommission_date = "2019-01-01" # inferred from overlapping RH/T cloud structures; review required
-instrument_type = "NA"
+name = "hygroclip_2021_2022"
+former_name = "instrument_2"
+installation_date = "2021-08-20"
+decommission_date = "2022-08-27"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "review_required"
+source_file = "LYN_L_2019_2022_raw.dat; LYN_L_2022_2025_raw.dat"
+parsing_confidence = "low_guessed_date"
+boundary_reason = "Mast tilt jump in the raw data on 2021-08-20 (visit); replaces the 2021-01-01 boundary"
 
 [[sensor]]
-name = "instrument_1a"
-installation_date = "2019-01-01" # inferred from overlapping RH/T cloud structures; review required
-decommission_date = "2020-01-01" # inferred from overlapping RH/T cloud structures; review required
-instrument_type = "NA"
+name = "hygroclip_2022_2023"
+former_name = "instrument_3"
+installation_date = "2022-08-27"
+decommission_date = "2023-08-20"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "review_required"
+source_file = "LYN_L_2019_2022_raw.dat; LYN_L_2022_2025_raw.dat"
+parsing_confidence = "low_guessed_date"
+boundary_reason = "Mast tilt jump in the raw data on 2022-08-27 (visit); replaces the 2022-01-01 boundary"
 
 [[sensor]]
-name = "instrument_1b"
-installation_date = "2020-01-01" # inferred from overlapping RH/T cloud structures; review required
-decommission_date = "2021-01-01" # inferred from overlapping RH/T cloud structures; review required
-instrument_type = "NA"
+name = "hygroclip_2023_2024"
+former_name = "instrument_4"
+installation_date = "2023-08-20"
+decommission_date = "2024-08-20"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "review_required"
+source_file = "LYN_L_2019_2022_raw.dat; LYN_L_2022_2025_raw.dat"
+parsing_confidence = "low_guessed_date"
+boundary_reason = "Day assumed (late-summer visit); replaces the 2023-01-01 boundary"
 
 [[sensor]]
-name = "instrument_1c"
-installation_date = "2021-01-01" # inferred from overlapping RH/T cloud structures; review required
-decommission_date = "2022-01-01" # inferred from overlapping RH/T cloud structures; review required
-instrument_type = "NA"
+name = "hygroclip_2024_2025"
+former_name = "instrument_5"
+installation_date = "2024-08-20"
+decommission_date = "2025-08-20"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "review_required"
+source_file = "LYN_L_2019_2022_raw.dat; LYN_L_2022_2025_raw.dat"
+parsing_confidence = "low_guessed_date"
+boundary_reason = "Day assumed (late-summer visit; the cold-weather RH reading also changes regime in August 2024); replaces the 2024-01-01 boundary"
 
 [[sensor]]
-name = "instrument_1d"
-installation_date = "2022-01-01" # inferred from overlapping RH/T cloud structures; review required
-decommission_date = "2023-01-01" # inferred from overlapping RH/T cloud structures; review required
-instrument_type = "NA"
+name = "hygroclip_2025_now"
+former_name = "instrument_6"
+installation_date = "2025-08-20"
+decommission_date = "NA" # open; 2026-08-20 split removed (user decision 2026-12-15)
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "review_required"
-
-[[sensor]]
-name = "instrument_1e"
-installation_date = "2023-01-01" # inferred from overlapping RH/T cloud structures; review required
-decommission_date = "2024-01-01" # inferred from overlapping RH/T cloud structures; review required
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "review_required"
-
-[[sensor]]
-name = "instrument_1f"
-installation_date = "2024-01-01" # inferred from overlapping RH/T cloud structures; review required
-decommission_date = "2025-01-01" # inferred from overlapping RH/T cloud structures; review required
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "review_required"
-
-[[sensor]]
-name = "instrument_1g"
-installation_date = "2025-01-01" # inferred from overlapping RH/T cloud structures; review required
-decommission_date = "2026-01-01" # inferred from overlapping RH/T cloud structures; review required
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "review_required"
-
-[[sensor]]
-name = "instrument_1h"
-installation_date = "2026-01-01" # inferred from overlapping RH/T cloud structures; review required
-decommission_date = "NA"
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "review_required"
+source_file = "LYN_L_2019_2022_raw.dat; LYN_L_2022_2025_raw.dat"
+parsing_confidence = "low_guessed_date"
+boundary_reason = "Day assumed (late-summer visit); replaces the 2025-01-01 boundary"

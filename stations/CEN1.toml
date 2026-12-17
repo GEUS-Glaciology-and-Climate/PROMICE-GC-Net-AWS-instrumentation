@@ -9,84 +9,64 @@
 # These dates are analytical boundaries inferred from the data.
 # They are not confirmed physical instrument-change dates from
 # maintenance records.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2022-07-24
+#  - removed split 2023-07-24
+#  - removed split 2024-07-24
+#  - removed split 2025-07-24
+#  - record now ends 2021-08-12
+#  - removed split 2021-07-24 (user decision 2026-12-15): only an analytical boundary, left a 19-day period; merged into instrument_1c
 
 [[sensor]]
-name = "instrument_1"
+name = "hygroclip_2017_2018"
+former_name = "instrument_1"
 installation_date = "2017-07-24" # observed start of the CEN1 Level-2 CSV
 decommission_date = "2018-07-24" # inferred from overlapping RH/T cloud structures
-instrument_type = "NA"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "CEN1_hour.csv"
 parsing_confidence = "cloud_plot_inferred_review_required"
 
 [[sensor]]
-name = "instrument_1a"
+name = "hygroclip_2018_2019"
+former_name = "instrument_1a"
 installation_date = "2018-07-24" # inferred from overlapping RH/T cloud structures
 decommission_date = "2019-07-24" # inferred from overlapping RH/T cloud structures
-instrument_type = "NA"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "CEN1_hour.csv"
 parsing_confidence = "cloud_plot_inferred_review_required"
 
 [[sensor]]
-name = "instrument_1b"
+name = "hygroclip_2019_2020"
+former_name = "instrument_1b"
 installation_date = "2019-07-24" # inferred from overlapping RH/T cloud structures
 decommission_date = "2020-07-24" # inferred from overlapping RH/T cloud structures
-instrument_type = "NA"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "CEN1_hour.csv"
 parsing_confidence = "cloud_plot_inferred_review_required"
 
 [[sensor]]
-name = "instrument_1c"
+name = "hygroclip_2020_2021"
+former_name = "instrument_1c"
 installation_date = "2020-07-24" # inferred from overlapping RH/T cloud structures
-decommission_date = "2021-07-24" # inferred from overlapping RH/T cloud structures
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "CEN1_hour.csv"
-parsing_confidence = "cloud_plot_inferred_review_required"
-
-[[sensor]]
-name = "instrument_1d"
-installation_date = "2021-07-24" # inferred from overlapping RH/T cloud structures
-decommission_date = "2022-07-24" # inferred from overlapping RH/T cloud structures
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "CEN1_hour.csv"
-parsing_confidence = "cloud_plot_inferred_review_required"
-
-[[sensor]]
-name = "instrument_1e"
-installation_date = "2022-07-24" # inferred from overlapping RH/T cloud structures
-decommission_date = "2023-07-24" # inferred from overlapping RH/T cloud structures
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "CEN1_hour.csv"
-parsing_confidence = "cloud_plot_inferred_review_required"
-
-[[sensor]]
-name = "instrument_1f"
-installation_date = "2023-07-24" # inferred from overlapping RH/T cloud structures
-decommission_date = "2024-07-24" # inferred from overlapping RH/T cloud structures
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "CEN1_hour.csv"
-parsing_confidence = "cloud_plot_inferred_review_required"
-
-[[sensor]]
-name = "instrument_1g"
-installation_date = "2024-07-24" # inferred from overlapping RH/T cloud structures
-decommission_date = "2025-07-24" # inferred from overlapping RH/T cloud structures
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "CEN1_hour.csv"
-parsing_confidence = "cloud_plot_inferred_review_required"
-
-[[sensor]]
-name = "instrument_1h"
-installation_date = "2025-07-24" # inferred from overlapping RH/T cloud structures
-decommission_date = "NA"
-instrument_type = "NA"
+decommission_date = "2021-08-12" # the CEN1 record ends on this date; 2021-07-24 boundary dropped (user decision 2026-12-15): analytical only, no documented change
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "CEN1_hour.csv"
 parsing_confidence = "cloud_plot_inferred_review_required"

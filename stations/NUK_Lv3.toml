@@ -14,20 +14,35 @@
 #
 # On 2026-06-22, the Lufft was marked replaced.
 
+# rh_recalibration = false: the humidity of these instruments is not recalibrated. In the
+# humidity recalibration (PROMICE-AWS-diagnostic/rh_recalibration_fit.py) the upper envelope of
+# the humidity against air temperature is brought to 100 % wrt ice. The data of this station are judged
+# good enough without it (user decision 2026-12-15). Remove the line to allow a fit.
+
 [[sensor]]
-name = "instrument_1"
+name = "lufft_2025_2026"
+former_name = "instrument_1"
 installation_date = "2025-06-07"
 decommission_date = "2026-06-22"
-instrument_type = "Temperature/humidity assembly"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
+rh_recalibration = false # judged unbiased, not recalibrated
 source_file = "maintenance sheets/NUK_Lv3_2025.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"
 
 [[sensor]]
-name = "instrument_2"
+name = "lufft_2026_now"
+former_name = "instrument_2"
 installation_date = "2026-06-22"
 decommission_date = "NA"
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
+rh_recalibration = false # judged unbiased, not recalibrated
 source_file = "maintenance sheets/NUK_Lv3_2026.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"

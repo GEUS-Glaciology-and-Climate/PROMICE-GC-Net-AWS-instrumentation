@@ -1,7 +1,8 @@
 # First-draft instrument database for SUM
 
 [[sensor]]
-name = "instrument_1"
+name = "vaisala_2026_now"
+former_name = "instrument_1"
 
 # Source: maintenance sheets/SUM_2026.pdf
 # GC-Net v4 maintenance/install sheet.
@@ -17,6 +18,9 @@ installation_date = "2026-06-14"
 decommission_date = "NA"
 
 instrument_type = "Vaisala"
+instrument_model = "HMP155E"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/SUM_2026.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"

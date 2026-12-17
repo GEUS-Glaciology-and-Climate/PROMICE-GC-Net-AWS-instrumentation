@@ -23,7 +23,8 @@
 
 
 [[sensor]]
-name = "instrument_1"
+name = "unknown_2024_now"
+former_name = "instrument_1"
 
 #  - CSV data-start boundary only.
 # Exact physical RH installation date not verified.
@@ -33,6 +34,9 @@ installation_date = "2024-11-15"
 decommission_date = "NA"
 
 instrument_type = "NA"
+instrument_model = "NA"
+instrument_type_source = "logger unknown"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "ORO_hour.csv"
 parsing_confidence = "csv_data_start_reviewed"

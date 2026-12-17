@@ -15,53 +15,111 @@
 # EGP_2026.pdf records Vaisala upper and lower replacement activity,
 # but the exact visit date is unresolved in the reviewed source.
 # Therefore no new 2026 date is introduced.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - 2022-06-17, 2023-06-21 and 2024-06-11 splits restored on 2026-12-15 as new instruments (user decision)
+#  - Vaisala period moved 2024-06-11 -> 2025-06-14
+#  - 2024 split dated 2024-06-17 (first valid t_l/rh_l; lower instrument starts then), 2026-12-15
+#  - added 2026-06-16 (high)
 
 [[sensor]]
-name = "instrument_1"
+name = "hygroclip_2016_2021"
+former_name = "instrument_1"
 installation_date = "2016-05-01" # first date in file
 decommission_date = "2021-08-12" 
-instrument_type = "Rotronic/HygroClip"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "EGP_2023.jpg; EGP_2023_2.jpg; EGP_2024.jpg"
 date_confidence = "high"
 boundary_reason = "Existing period retained from reviewed project record"
 
 [[sensor]]
-name = "instrument_1b"
+# Splits on 2022-06-17 and 2023-06-21 were removed on 2026-12-14 and restored on 2026-12-15 as new instruments (user decision), see instrument_1c and instrument_1d below.
+name = "hygroclip_2021_2022"
+former_name = "instrument_1b"
 installation_date = "2021-08-12" 
-decommission_date = "2022-06-17" 
-instrument_type = "Rotronic/HygroClip"
+decommission_date = "2022-06-17" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "EGP_2023.jpg; EGP_2023_2.jpg; EGP_2024.jpg"
 date_confidence = "high"
 boundary_reason = "Existing period retained from reviewed project record"
 
+# Added 2026-12-15 on the user's instruction: new humidity instruments at EGP in 2022, 2023 and 2024.
+# This overrides the earlier 2026-12-14 readings (workbook: HygroClip still 2021; 2023 HygroClip reused in a new assembly; 2024 Rotronics kept).
 [[sensor]]
-name = "instrument_1c"
-installation_date = "2022-06-17"   
-decommission_date = "2023-06-21"
-instrument_type = "Rotronic/HygroClip"
+name = "hygroclip_2022_2023"
+former_name = "instrument_1c"
+installation_date = "2022-06-17"
+decommission_date = "2023-06-21" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "EGP_2023.jpg; EGP_2023_2.jpg; EGP_2024.jpg"
-date_confidence = "high"
-boundary_reason = "Existing diagnostic boundary retained at the documented 2023-06-21 maintenance visit"
+source_file = "user decision 2026-12-15; maintenance sheets/EGP_2023.jpg; maintenance sheets/EGP_2024.jpg"
+parsing_confidence = "user_stated_new_instrument"
+boundary_reason = "New instrument at the 2022 visit, stated by the user on 2026-12-15 (date from the earlier analytical split; no 2022 maintenance sheet)"
 
 [[sensor]]
-name = "instrument_1d"
+name = "hygroclip_2023_2024"
+former_name = "instrument_1d"
 installation_date = "2023-06-21"
-decommission_date = "2024-06-11"
-instrument_type = "Rotronic/HygroClip"
+decommission_date = "2024-06-17" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "EGP_2023.jpg; EGP_2023_2.jpg; EGP_2024.jpg"
-date_confidence = "high"
-boundary_reason = "Existing diagnostic period retained until the documented GC-Net AWS v4 Vaisala upgrade on 2024-06-11"
+source_file = "user decision 2026-12-15; maintenance sheets/EGP_2023.jpg; maintenance sheets/EGP_2024.jpg"
+parsing_confidence = "user_stated_new_instrument"
+boundary_reason = "New instrument at the 2023 visit (new assembly), stated by the user on 2026-12-15, although the 2023 sheet reports the HygroClip reused"
 
 [[sensor]]
-name = "instrument_2"
-installation_date = "2024-06-11"
+name = "hygroclip_2024_2025"
+former_name = "instrument_1e"
+installation_date = "2024-06-17" # first valid t_l and rh_l in the logger data (2024-06-17 13:50); was 2024-06-11 (sheet date)
+decommission_date = "2025-06-14" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
+serial_number = "NA"
+source_file = "user decision 2026-12-15; maintenance sheets/EGP_2023.jpg; maintenance sheets/EGP_2024.jpg"
+parsing_confidence = "user_stated_new_instrument"
+boundary_reason = "New instrument at the 2024 visit, stated by the user on 2026-12-15, although the 2024 sheet reports the Rotronics kept. The lower humidity instrument starts here: first valid t_l/rh_l in the raw logger file is 2024-06-17 13:50, the same date as the status sheet and the modem start in aws-l0 (2024-06-17 13:00); the 2024-06-11 date of the sheet was replaced"
+
+[[sensor]]
+name = "vaisala_2025_2026"
+former_name = "instrument_2"
+installation_date = "2025-06-14" # was 2024-06-11
+decommission_date = "2026-06-16" # see next entry
+instrument_type = "Vaisala"
+instrument_model = "HMP155E"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
+serial_number = "NA"
+source_file = "maintenance sheets/EGP_25.pdf"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: sheet EGP_25 + confirmed in review 2026-12-14. one-level Rotronic replaced by two-level Vaisalas. Vaisala installation; nothing changed in 2024 (confirmed in review 2026-12-14)"
+
+[[sensor]]
+name = "vaisala_2026_now"
+former_name = "documented_2026-06-16"
+installation_date = "2026-06-16"
 decommission_date = "NA"
 instrument_type = "Vaisala"
+instrument_model = "HMP155E"
+instrument_type_source = "recorded"
+documentation_status = "documented"
 serial_number = "NA"
-source_file = "EGP_2024.jpg; EGP_2024_2.jpg; EGP_2026.pdf"
-date_confidence = "high for installation; unresolved for decommission"
-boundary_reason = "Installed during the documented GC-Net AWS v4 Vaisala upgrade; EGP_2026.pdf records later Vaisala replacement activity but its exact visit date remains unresolved"
+source_file = "maintenance sheets/EGP_2026.pdf; resources/Station and Instrument Status.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: maintenance sheet + status. Applies to the lower level only"

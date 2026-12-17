@@ -1,66 +1,94 @@
 # TAS_A relative-humidity instrument periods
+#
+# Visits with nothing recorded about the probe (approach decided 2026-12-14):
+# - HygroClip cell blue, orange or red in Equipment fieldwork.xlsx (replacement planned):
+#   counted as an instrument change, LOW confidence, not confirmed by a maintenance record.
+# - HygroClip cell green (functional): instrument kept unchanged.
+# - Visits in 2011 or earlier: not turned into instrument changes.
 
 [[sensor]]
-name = "instrument_1"
+name = "hygroclip_2013_2014"
+former_name = "instrument_1"
 station_id = "TAS_A"
 installation_date = "2013-08-27"
 decommission_date = "2014-08-02"
-instrument_type = "Rotronic/HygroClip"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "60956910"
 source_file = "maintenance sheets/TAS_A_2013.docx; maintenance sheets/TAS_A_2014.pdf"
 parsing_confidence = "exact_initial_installation_date; decommission_date_from_2014_visit_context"
 
 [[sensor]]
-name = "instrument_2"
+name = "hygroclip_2014_2016"
+former_name = "instrument_2"
 station_id = "TAS_A"
 installation_date = "2014-08-02"
-decommission_date = "2019-05-01"
-instrument_type = "Rotronic/HygroClip"
+decommission_date = "2016-08-12" # planned replacement, see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "61180280"
 source_file = "maintenance sheets/TAS_A_2014.pdf; maintenance sheets/TAS_A_2015.pdf"
 parsing_confidence = "installation_date_from_2014_visit_context; exact_decommission_date"
 
 [[sensor]]
-name = "instrument_3"
+name = "hygroclip_2016_2019"
+former_name = "planned_2016-08-12"
+station_id = "TAS_A"
+installation_date = "2016-08-12" # planned replacement, not confirmed
+decommission_date = "2019-05-01"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "planned"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_planned_replacement_not_confirmed"
+boundary_reason = "HygroClip replacement planned in Equipment fieldwork.xlsx (blue: routine replacement) for the visit of 2016-08-12; nothing recorded on site, so not confirmed"
+
+[[sensor]]
+name = "hygroclip_2019_2021"
+former_name = "instrument_3"
 station_id = "TAS_A"
 installation_date = "2019-05-01"
 decommission_date = "2021-09-07"
-instrument_type = "Rotronic/HygroClip"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "61222787"
 source_file = "maintenance sheets/TAS_A_2019.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"
 
 [[sensor]]
-name = "instrument_4"
+name = "hygroclip_2021_2022"
+former_name = "instrument_4"
 station_id = "TAS_A"
 installation_date = "2021-09-07"
 decommission_date = "2022-09-03"
-instrument_type = "Rotronic/HygroClip"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "20499269"
 source_file = "maintenance sheets/TAS_A_2021.pdf; maintenance sheets/TAS_A_2021_2.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"
 
 [[sensor]]
-name = "instrument_5"
+name = "hygroclip_2022_2024"
+former_name = "instrument_5"
 station_id = "TAS_A"
 installation_date = "2022-09-03"
 decommission_date = "2024-09-09"
-instrument_type = "Rotronic/HygroClip"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/TAS_A_2022.pdf; maintenance sheets/TAS_A_2023.pdf; maintenance sheets/TAS_A_2024.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"
 
-[[sensor]]
-name = "instrument_6"
-station_id = "TAS_A"
-
-# Lufft was not installed during the initial 9 September visit
-# because the cable was missing.
-# The station was revisited on 11 September 2024.
-installation_date = "2024-09-11"
-decommission_date = "NA"
-
-instrument_type = "Lufft"
-serial_number = "NA"
-source_file = "maintenance sheets/TAS_A_2024.pdf"
-parsing_confidence = "exact_maintenance_sheet_date"
+# v2 station taken down on 2024-09-09. The Lufft installed on 2024-09-11 belongs to TAS_Av3 and was removed here (decision of 2026-12-15).

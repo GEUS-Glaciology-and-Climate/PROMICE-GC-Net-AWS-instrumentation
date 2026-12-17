@@ -5,12 +5,24 @@
 #
 # Maintenance date:
 # - 2014-08-23
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2014-08-23
+#  - moved 2013-09-01 -> 2013-08-15
+#  - 2013-08-15 split removed on 2026-12-15 (user decision): one instrument for the whole record, 2012-08-20 to 2015-08-24
 
 [[sensor]]
-name = "instrument_1"
-installation_date = "2014-08-23"
-decommission_date = "NA"
-instrument_type = "Temperature/humidity assembly"
+# Single instrument for the whole record (user decision 2026-12-15). The 2013-08-15 split (workbook year 2013 + visit log) was removed.
+name = "hygroclip_2012_2015"
+former_name = "instrument_1"
+installation_date = "2012-08-20" # data start
+decommission_date = "2015-08-24" # last time stamp of the data (station decommissioned)
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000 (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "maintenance sheets/QAS_A_2014.pdf"
-parsing_confidence = "exact_maintenance_sheet_date"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx; user decision 2026-12-15"
+parsing_confidence = "user_stated_single_instrument"
+boundary_reason = "User stated that QAS_A had one instrument for the whole period; no split"

@@ -4,9 +4,142 @@
 # - maintenance sheets/KPC_U_2016.pdf
 # - maintenance sheets/KPC_U_2019.pdf
 # - maintenance sheets/KPC_U_2022.pdf
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2013-09-01
+#  - removed split 2014-09-01
+#  - removed split 2015-09-01
+#  - removed split 2022-05-28
+#  - removed split 2023-09-01
+#  - removed split 2024-09-01
+#  - moved 2012-09-01 -> 2012-07-19
+#  - added guessed splits 2013-07-20, 2014-07-20, 2015-07-20 (low, user decision 2026-12-15; days assumed)
 
 [[sensor]]
-name = "instrument_1"
+name = "hygroclip_2008_2009"
+former_name = "unrecorded_1"
+installation_date = "2008-07-17" # data start
+decommission_date = "2009-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2009_2010"
+former_name = "unrecorded_2"
+installation_date = "2009-09-01" # analytical yearly boundary
+decommission_date = "2010-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2010_2011"
+former_name = "unrecorded_3"
+installation_date = "2010-09-01" # analytical yearly boundary
+decommission_date = "2011-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2011_2012"
+former_name = "unrecorded_4"
+installation_date = "2011-09-01" # analytical yearly boundary
+decommission_date = "2012-07-19" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+# Split on 2015-09-01 removed: Workbook: same 2012 probe until the 2016 swap.
+# Split on 2014-09-01 removed: Workbook: same 2012 probe until the 2016 swap.
+# Split on 2013-09-01 removed: Workbook: same 2012 probe until the 2016 swap.
+name = "hygroclip_2012_2013"
+former_name = "documented_2012-07-19"
+installation_date = "2012-07-19" # was 2012-09-01
+decommission_date = "2013-07-20" # see next entry (guessed split, user decision 2026-12-15)
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "medium_documented_change"
+boundary_reason = "Install year in Equipment fieldwork.xlsx, day taken from the visit log. visit date marked as guessed in log"
+
+[[sensor]]
+# Added 2026-12-15 on the user's instruction: splits at KPC_U between 2012 and 2016. Day assumed (20 July, anniversary of the 2012-07-19 install and close to the 2016-07-26 visit); not a documented visit.
+# Evidence against: the 2013, 2014 and 2015 workbook sheets say "no visit" and the HygroClip year stays 2012 until the 2016 sheet; raw RH 2012-2016 shows no clear step and no data gap.
+name = "hygroclip_2013_2014"
+former_name = "guessed_2013-07-20"
+installation_date = "2013-07-20" # day assumed
+decommission_date = "2014-07-20" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "guessed"
+serial_number = "NA"
+source_file = "user decision 2026-12-15"
+parsing_confidence = "low_guessed_replacement_date"
+boundary_reason = "User stated that changes happened between 2012 and 2016; date guessed. Workbook says 'no visit' in 2013 and HygroClip year 2012"
+
+[[sensor]]
+# Added 2026-12-15 on the user's instruction: splits at KPC_U between 2012 and 2016. Day assumed (20 July, anniversary of the 2012-07-19 install and close to the 2016-07-26 visit); not a documented visit.
+# Evidence against: the 2013, 2014 and 2015 workbook sheets say "no visit" and the HygroClip year stays 2012 until the 2016 sheet; raw RH 2012-2016 shows no clear step and no data gap.
+name = "hygroclip_2014_2015"
+former_name = "guessed_2014-07-20"
+installation_date = "2014-07-20" # day assumed
+decommission_date = "2015-07-20" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "guessed"
+serial_number = "NA"
+source_file = "user decision 2026-12-15"
+parsing_confidence = "low_guessed_replacement_date"
+boundary_reason = "User stated that changes happened between 2012 and 2016; date guessed. Workbook says 'no visit' in 2014 and HygroClip year 2012"
+
+[[sensor]]
+# Added 2026-12-15 on the user's instruction: splits at KPC_U between 2012 and 2016. Day assumed (20 July, anniversary of the 2012-07-19 install and close to the 2016-07-26 visit); not a documented visit.
+# Evidence against: the 2013, 2014 and 2015 workbook sheets say "no visit" and the HygroClip year stays 2012 until the 2016 sheet; raw RH 2012-2016 shows no clear step and no data gap.
+name = "hygroclip_2015_2016"
+former_name = "guessed_2015-07-20"
+installation_date = "2015-07-20" # day assumed
+decommission_date = "2016-07-26" # start of the next recorded period
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "guessed"
+serial_number = "NA"
+source_file = "user decision 2026-12-15"
+parsing_confidence = "low_guessed_replacement_date"
+boundary_reason = "User stated that changes happened between 2012 and 2016; date guessed. Workbook says 'no visit' in 2015 and HygroClip year 2012"
+
+[[sensor]]
+name = "hygroclip_2016_2019"
+former_name = "instrument_1"
 
 # Source: KPC_U_2016.pdf
 # Maintenance date: 2016-07-26
@@ -16,28 +149,44 @@ installation_date = "2016-07-26"
 # Maintenance date: 2019-07-13
 decommission_date = "2019-07-13"
 
-instrument_type = "Rotronic/HygroClip"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/KPC_U_2016.pdf; maintenance sheets/KPC_U_2019.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"
 
-
 [[sensor]]
-name = "instrument_2"
+# Split on 2024-09-01 removed: 2022 sheet 'Not changed'; workbook 2025 still 2019.
+# Split on 2023-09-01 removed: 2022 sheet 'Not changed'; workbook 2025 still 2019.
+# Split on 2022-05-28 removed: 2022 sheet 'Not changed'; workbook 2025 still 2019.
+name = "hygroclip_2019_2025"
+former_name = "instrument_2"
 
 # Source: KPC_U_2019.pdf
 # Maintenance date: 2019-07-13
 installation_date = "2019-07-13"
+decommission_date = "2025-09-01" # analytical yearly boundary
 
-# Source: KPC_U_2022.pdf
-# Maintenance date: 2022-05-28
-#
-# Important:
-# KPC_U_2022.pdf explicitly states that the HygroClip
-# was "Not changed."
-decommission_date = "2022-05-28"
-
-instrument_type = "Rotronic/HygroClip"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/KPC_U_2019.pdf; maintenance sheets/KPC_U_2022.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"
+
+[[sensor]]
+name = "hygroclip_2025_now"
+former_name = "unrecorded_12"
+installation_date = "2025-09-01" # analytical yearly boundary
+decommission_date = "NA" # open, no later record
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"

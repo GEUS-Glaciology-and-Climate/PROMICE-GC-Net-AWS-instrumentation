@@ -23,14 +23,37 @@
 # The source does not associate the lower RH/T replacement with
 # one specific visit date. Therefore, no new exact instrument
 # boundary is introduced.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - added 2025-04-22 (high)
 
 [[sensor]]
-name = "instrument_1"
+name = "lufft_2023_2025"
+former_name = "instrument_1"
 station_id = "ZAC_A"
 installation_date = "2023-04-22" #  CSV data-start boundary only
-decommission_date = "NA"
-instrument_type = "Temperature/humidity assembly"
+decommission_date = "2025-04-22" # see next entry
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "ZAC_A_hour.csv; maintenance sheets/ZAC_A_2025.docx"
 parsing_confidence = "csv_data_start_reviewed; lower_RH_replacement_confirmed_but_exact_2025_date_unresolved"
 boundary_reason = "The available Level-2 record begins on 2023-04-22. The lower RH/T assembly was replaced during maintenance on 16, 18 or 22 April 2025, but the exact replacement day is not identified."
+
+[[sensor]]
+name = "lufft_2025_now"
+former_name = "documented_2025-04-22"
+station_id = "ZAC_A"
+installation_date = "2025-04-22"
+decommission_date = "NA"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "maintenance sheets/ZAC_A_2025.docx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: sheet ZAC_A_2025. lower only. Applies to the lower level only"

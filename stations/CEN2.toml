@@ -12,47 +12,66 @@
 # structures observed in the RH-versus-temperature cloud plots.
 # These plot-derived boundaries are analytical boundaries and
 # should not be interpreted as confirmed physical instrument changes.
-
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2026-06-09
+#  - moved 2022-07-01 -> 2022-06-17
+#  - moved 2024-07-01 -> 2024-05-15
 
 [[sensor]]
-name = "instrument_1"
-installation_date = "2022-07-01"
+name = "lufft_2021_2022"
+former_name = "unrecorded_1"
+installation_date = "2021-08-12" # data start
+decommission_date = "2022-06-17" # see next entry
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "lufft_2022_2023"
+former_name = "instrument_1"
+installation_date = "2022-06-17" # was 2022-07-01
 decommission_date = "2023-07-01" # inferred from overlapping RH/T cloud structures
-instrument_type = "NA"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "CEN2_2022.pdf"
-date_confidence = "installation_filename_year_only_review_required; decommission_cloud_plot_inferred_review_required"
-boundary_reason = "Installation uses a filename-year fallback; decommission boundary inferred from overlapping RH/T cloud structures and not confirmed as a physical instrument change"
-
+source_file = "maintenance sheets/CEN2_2022.pdf"
+parsing_confidence = "medium_documented_change"
+boundary_reason = "Documented by: maintenance sheet. sheet: lower replaced, upper reused; workbook says the reverse. Applies to one level only"
 
 [[sensor]]
-name = "instrument_1a"
+name = "lufft_2023_2024"
+former_name = "instrument_1a"
 installation_date = "2023-07-01" # inferred from overlapping RH/T cloud structures
-decommission_date = "2024-07-01" # inferred from overlapping RH/T cloud structures
-instrument_type = "NA"
+decommission_date = "2024-05-15" # see next entry
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "CEN2_2022.pdf"
 date_confidence = "cloud_plot_inferred_review_required"
 boundary_reason = "Analytical period inferred from overlapping RH/T cloud structures; not confirmed as a physical instrument change by the maintenance record"
 
-
 [[sensor]]
-name = "instrument_1b"
-installation_date = "2024-07-01" # inferred from overlapping RH/T cloud structures
-decommission_date = "2026-06-09" # inferred from overlapping RH/T cloud structures
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "CEN2_2022.pdf"
-date_confidence = "cloud_plot_inferred_review_required"
-boundary_reason = "Analytical period inferred from overlapping RH/T cloud structures; not confirmed as a physical instrument change by the maintenance record"
-
-
-[[sensor]]
-name = "instrument_2"
-installation_date = "2026-06-09"
+# Split on 2026-06-09 removed: Only the Lufft was swapped; Vaisala (the RH sensor) unchanged. [sources of the removed entry: CEN2_2026.pdf]
+name = "vaisala_2024_now"
+former_name = "instrument_1b"
+installation_date = "2024-05-15" # was 2024-07-01
 decommission_date = "NA"
 instrument_type = "Vaisala"
+instrument_model = "HMP155E"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "CEN2_2026.pdf"
-date_confidence = "review_required"
-boundary_reason = "Vaisala instrument period associated with the CEN2_2026 maintenance record; exact boundary requires confirmation"
+source_file = "resources/Station and Instrument Status.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: status sheet, confirmed in review 2026-12-14. Vaisala installed. Vaisala installation"

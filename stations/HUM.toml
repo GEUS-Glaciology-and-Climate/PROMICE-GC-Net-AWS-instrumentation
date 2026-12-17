@@ -12,43 +12,55 @@
 #
 # The intermediate boundaries were retained as analytical diagnostic
 # boundaries. These are not confirmed physical instrument-change dates.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - split 2023-06-19 replaced on 2026-12-15 by a split on 2023-06-30 (user decision, both booms)
+#  - removed split 2026-06-06
+#  - moved 2024-06-19 -> 2024-05-21
 
 [[sensor]]
-name = "instrument_1"
+# Split on 2023-06-19 removed on 2026-12-14 (workbook: both sensors still 2022); a 2023 split was then restored on 2026-12-15 by user decision, on the status-sheet visit date 2023-06-30 (see documented_2023-06-30).
+name = "lufft_2022_2023"
+former_name = "instrument_1"
 installation_date = "2022-06-19"
-decommission_date = "2023-06-19" # diagnostic boundary; not confirmed physical instrument change
-instrument_type = "Temperature/humidity assembly"
+decommission_date = "2023-06-30" # see next entry
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "HUM_2022.pdf; HUM_2026.pdf; PROMICE_maintenance.xlsx"
 parsing_confidence = "installation_maintenance_supported; decommission_diagnostic_boundary_not_physically_verified"
 boundary_reason = "RH/T period begins at the documented 2022 maintenance boundary; the later boundary is retained for diagnostic separation and is not confirmed as a physical instrument change"
 
 [[sensor]]
-name = "instrument_1a"
-installation_date = "2023-06-19" # diagnostic boundary; not confirmed physical instrument change
-decommission_date = "2024-06-19" # diagnostic boundary; not confirmed physical instrument change
-instrument_type = "Temperature/humidity assembly"
+# Added 2026-12-15 on the user's instruction: instrument split at HUM in 2023, both booms (upper and lower).
+# Overrides the workbook reading of 2026-12-14 (both sensors still 2022). No 2023 maintenance sheet; date is the 2023 visit in Station and Instrument Status.xlsx.
+name = "lufft_2023_2024"
+former_name = "documented_2023-06-30"
+installation_date = "2023-06-30"
+decommission_date = "2024-05-21" # see next entry
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "documented"
 serial_number = "NA"
-source_file = "HUM_2022.pdf; HUM_2026.pdf; PROMICE_maintenance.xlsx"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
-boundary_reason = "Analytical diagnostic period retained from the existing instrumentation record; boundaries are not confirmed physical instrument changes"
+source_file = "resources/Station and Instrument Status.xlsx; user decision 2026-12-15"
+parsing_confidence = "user_stated_new_instrument"
+boundary_reason = "Both booms changed in 2023, stated by the user on 2026-12-15; visit date from the status sheet; workbook still listed 2022"
 
 [[sensor]]
-name = "instrument_1b"
-installation_date = "2024-06-19" # diagnostic boundary; not confirmed physical instrument change
-decommission_date = "2026-06-06"
-instrument_type = "Temperature/humidity assembly"
-serial_number = "NA"
-source_file = "HUM_2022.pdf; HUM_2026.pdf; PROMICE_maintenance.xlsx"
-parsing_confidence = "installation_diagnostic_boundary_not_physically_verified; decommission_exact_maintenance_sheet_date"
-boundary_reason = "The 2024 start is a retained diagnostic boundary; the subsequent 2026 maintenance boundary is documented"
-
-[[sensor]]
-name = "instrument_2"
-installation_date = "2026-06-06"
+# Split on 2026-06-06 removed: Only Lufft swapped and Vaisala shield; Vaisala sensors unchanged.
+name = "vaisala_2024_now"
+former_name = "instrument_1b"
+installation_date = "2024-05-21" # was 2024-06-19
 decommission_date = "NA"
-instrument_type = "Lufft"
+instrument_type = "Vaisala"
+instrument_model = "HMP155E"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "HUM_2026.pdf"
-parsing_confidence = "exact_maintenance_sheet_date"
-boundary_reason = "HUM_2026.pdf records the 2026-06-06 maintenance event"
+source_file = "resources/Station and Instrument Status.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: status sheet, confirmed in review 2026-12-14. Vaisala installed. Vaisala installation"

@@ -4,37 +4,77 @@
 # - SCO_L_hour.csv
 # - maintenance sheets/SCO_L_2014.pdf
 # - maintenance sheets/SCO_L_2024.pdf
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2014-08-09
+#  - added 2012-07-01 (high)
+#  - added 2017-08-06 (medium)
+#  - added 2020-07-26 (high)
 
 [[sensor]]
-name = "instrument_1"
+name = "hygroclip_2008_2012"
+former_name = "instrument_1"
 
 #CSV data-start boundary only.
 installation_date = "2008-07-22"
+decommission_date = "2012-07-01" # see next entry
 
-# Source: SCO_L_2014.pdf
-# Maintenance date: 2014-08-09
-decommission_date = "2014-08-09"
-
-instrument_type = "NA"
+instrument_type = "Rotronic HygroClip" # as recorded for 2014-08-09
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "SCO_L_hour.csv; maintenance sheets/SCO_L_2014.pdf"
 parsing_confidence = "csv_data_start_reviewed; exact_decommission_date"
 
 
 [[sensor]]
-name = "instrument_2"
+# Split on 2014-08-09 removed: Confirmed in review 2026-12-14: not changed in 2014 (kept serial 60835530). [sources of the removed entry: maintenance sheets/SCO_L_2014.pdf; maintenance sheets/SCO_L_2024.pdf]
+name = "hygroclip_2012_2017"
+former_name = "documented_2012-07-01"
+installation_date = "2012-07-01"
+decommission_date = "2017-08-06" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "documented"
+serial_number = "60835530" # as recorded for 2014-08-09
+source_file = "resources/Equipment fieldwork.xlsx"
+parsing_confidence = "high_documented_change_day_assumed"
+boundary_reason = "Install year in Equipment fieldwork.xlsx; no visit day on record. Only the year is known, 1 July is a placeholder"
 
-# Source: SCO_L_2014.pdf
-# Maintenance date: 2014-08-09
-installation_date = "2014-08-09"
+
+[[sensor]]
+name = "hygroclip_2017_2020"
+former_name = "documented_2017-08-06"
+installation_date = "2017-08-06"
+decommission_date = "2020-07-26" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "medium_assembly_changed_probe_field_empty"
+boundary_reason = "Rotronic assembly changed in 2017 per Equipment fieldwork.xlsx but the HygroClip field was left empty; counted as a probe change (decision of 2026-12-14)"
+
+
+[[sensor]]
+name = "hygroclip_2020_2024"
+former_name = "documented_2020-07-26"
+installation_date = "2020-07-26"
 
 # Source: SCO_L_2024.pdf
 # Maintenance date: 2024-08-12
 # Upgrade from v2 to v3_rewired.
 # Temperature/humidity assembly: Shipped = Y, Replaced = Y.
 decommission_date = "2024-08-12"
-
-instrument_type = "Rotronic/HygroClip"
-serial_number = "60835530"
-source_file = "maintenance sheets/SCO_L_2014.pdf; maintenance sheets/SCO_L_2024.pdf"
-parsing_confidence = "exact_maintenance_sheet_date"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Install year in Equipment fieldwork.xlsx, day taken from the visit log. HygroClip year 2020"

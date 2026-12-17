@@ -20,19 +20,89 @@
 #
 # The period remains open-ended because the end of the available
 # CSV record does not establish physical sensor decommissioning.
-
+#
+# Visits with nothing recorded about the probe (approach decided 2026-12-14):
+# - HygroClip cell blue, orange or red in Equipment fieldwork.xlsx (replacement planned):
+#   counted as an instrument change, LOW confidence, not confirmed by a maintenance record.
+# - HygroClip cell green (functional): instrument kept unchanged.
+# - Visits in 2011 or earlier: not turned into instrument changes.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - added 2012-07-01 (high)
+#  - added 2016-07-21 (medium)
 
 [[sensor]]
-name = "instrument_1"
+name = "hygroclip_2010_2012"
+former_name = "instrument_1"
 
 # CSV data-start boundary only.
 # Exact physical RH installation date not verified.
 installation_date = "2010-08-10"
+decommission_date = "2012-07-01" # see next entry
 
-# No verified physical RH decommission date.
-decommission_date = "NA"
-
-instrument_type = "NA"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "THU_U_hour.csv"
 parsing_confidence = "csv_data_start_reviewed"
+
+[[sensor]]
+name = "hygroclip_2012_2014"
+former_name = "documented_2012-07-01"
+installation_date = "2012-07-01"
+decommission_date = "2014-09-15" # planned replacement, see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx"
+parsing_confidence = "high_documented_change_day_assumed"
+boundary_reason = "Install year in Equipment fieldwork.xlsx; no visit day on record. Only the year is known, 1 July is a placeholder"
+
+[[sensor]]
+name = "hygroclip_2014_2016"
+former_name = "planned_2014-09-15"
+installation_date = "2014-09-15" # planned replacement, not confirmed
+decommission_date = "2016-07-21" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "planned"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_planned_replacement_not_confirmed"
+boundary_reason = "HygroClip replacement planned in Equipment fieldwork.xlsx (blue: routine replacement) for the visit of 2014-09-15; nothing recorded on site, so not confirmed"
+
+[[sensor]]
+name = "hygroclip_2016_2018"
+former_name = "documented_2016-07-21"
+installation_date = "2016-07-21"
+decommission_date = "2018-05-22" # planned replacement, see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "medium_assembly_changed_probe_field_empty"
+boundary_reason = "Rotronic assembly changed in 2016 per Equipment fieldwork.xlsx but the HygroClip field was left empty; counted as a probe change (decision of 2026-12-14)"
+
+[[sensor]]
+name = "hygroclip_2018_now"
+former_name = "planned_2018-05-22"
+installation_date = "2018-05-22" # planned replacement, not confirmed
+
+# No verified physical RH decommission date.
+decommission_date = "NA"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "planned"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_planned_replacement_not_confirmed"
+boundary_reason = "HygroClip replacement planned in Equipment fieldwork.xlsx (blue: routine replacement) for the visit of 2018-05-22; nothing recorded on site, so not confirmed"

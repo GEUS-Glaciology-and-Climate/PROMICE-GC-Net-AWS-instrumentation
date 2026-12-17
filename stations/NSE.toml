@@ -22,26 +22,33 @@
 # - 2026-05-01: upper and lower Lufft sensors replaced.
 
 [[sensor]]
-name = "instrument_1"
+name = "lufft_2021_2022"
+former_name = "instrument_1"
 
 # Existing filename-year fallback retained.
 # NSE field work is documented on 2021-06-19, but the source does
 # not explicitly establish RH/T installation or replacement.
-installation_date = "2021-07-01"
+# 2026-12-15: merged with the 12-day "unrecorded_1" period (2021-06-19 to 2021-07-01). 2021-07-01 was only the NSE_2021 file year, not a visit date;
+# the status sheet gives the installation as 2021-06-19, the same day the data start.
+installation_date = "2021-06-19" # installation and data start; was 2021-07-01
 
 # Source: NSE_2022.pdf
 # Date: 23-06-2022
 # Upper temperature/humidity assembly: Shipped = Y, Replaced = Y
 decommission_date = "2022-06-23"
 
-instrument_type = "NA"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/NSE_2021.pdf; maintenance sheets/NSE_2021_2.pdf; maintenance sheets/NSE_2022.pdf"
 parsing_confidence = "installation_filename_year_reviewed; exact_decommission_date"
 
 
 [[sensor]]
-name = "instrument_2"
+name = "lufft_2022_2023"
+former_name = "instrument_2"
 
 # Source: NSE_2022.pdf
 # Date: 23-06-2022
@@ -51,14 +58,18 @@ installation_date = "2022-06-23"
 # Date: 09 JUN 2023
 decommission_date = "2023-06-09"
 
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/NSE_2022.pdf; maintenance sheets/NSE_2023_2.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"
 
 
 [[sensor]]
-name = "instrument_3"
+name = "lufft_2023_2024"
+former_name = "instrument_3"
 
 # Source: NSE_2023_2.pdf
 # Date: 09 JUN 2023
@@ -69,14 +80,18 @@ installation_date = "2023-06-09"
 # Upper and lower temperature/humidity assemblies replaced.
 decommission_date = "2024-05-21"
 
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/NSE_2023_2.pdf; maintenance sheets/NSE_2024.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"
 
 
 [[sensor]]
-name = "instrument_4"
+name = "lufft_2024_2025"
+former_name = "instrument_4"
 
 # Source: NSE_2024.pdf
 # Date: 21/5-2024
@@ -88,14 +103,18 @@ installation_date = "2024-05-21"
 # Upper and lower Lufft assemblies replaced.
 decommission_date = "2025-05-20"
 
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/NSE_2024.pdf; maintenance sheets/NSE_2025.pdf; maintenance sheets/NSE_2025_2.jpg; maintenance sheets/NSE_2025_3.jpg"
 parsing_confidence = "exact_maintenance_sheet_date"
 
 
 [[sensor]]
-name = "instrument_5"
+name = "lufft_2025_2026"
+former_name = "instrument_5"
 
 # Source: NSE_2025.pdf / NSE_2025_2.jpg / NSE_2025_3.jpg
 # Date: 20 May 2025
@@ -107,14 +126,18 @@ installation_date = "2025-05-20"
 # Lufft lower: Replace = Yes
 decommission_date = "2026-05-01"
 
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/NSE_2025.pdf; maintenance sheets/NSE_2025_2.jpg; maintenance sheets/NSE_2025_3.jpg; maintenance sheets/NSE_2026.docx"
 parsing_confidence = "exact_maintenance_sheet_date"
 
 
 [[sensor]]
-name = "instrument_6"
+name = "lufft_2026_now"
+former_name = "instrument_6"
 
 # Source: NSE_2026.docx
 # Date: 01-05-2026
@@ -124,7 +147,10 @@ installation_date = "2026-05-01"
 
 decommission_date = "NA"
 
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/NSE_2026.docx"
 parsing_confidence = "exact_maintenance_sheet_date"

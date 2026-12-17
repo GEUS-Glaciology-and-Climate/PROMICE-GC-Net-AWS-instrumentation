@@ -1,8 +1,56 @@
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2025-09-02
+
+# rh_recalibration = false: the humidity of these instruments is not recalibrated. In the
+# humidity recalibration (PROMICE-AWS-diagnostic/rh_recalibration_fit.py) the upper envelope of
+# the humidity against air temperature is brought to 100 % wrt ice. Here the envelope reaches
+# 100 % only near the melting point and falls steadily toward colder air, with no sharp upper
+# limit, so the dry air is taken as real and not as a sensor bias. Remove the line to allow a fit.
+
 [[sensor]]
-name = "instrument_1"
-installation_date = "2025-09-02"
-decommission_date = "NA"
-instrument_type = "Lufft"
+name = "lufft_2022_2023"
+former_name = "unrecorded_1"
+installation_date = "2022-08-29" # data start
+decommission_date = "2023-09-01" # analytical yearly boundary
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "unrecorded"
 serial_number = "NA"
-source_file = "QAS_Lv3_hour.csv; maintenance sheets/QAS_L_2022.pdf; maintenance sheets/QAS_Lv3_2024.pdf"
-parsing_confidence = "exact_maintenance_sheet_date"
+rh_recalibration = false # no saturation edge in the cold
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "lufft_2023_2024"
+former_name = "unrecorded_2"
+installation_date = "2023-09-01" # analytical yearly boundary
+decommission_date = "2024-09-01" # analytical yearly boundary
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "unrecorded"
+serial_number = "NA"
+rh_recalibration = false # no saturation edge in the cold
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+# Split on 2025-09-02 removed: 2025 sheet: T/hum shipped N, replaced N. [sources of the removed entry: QAS_Lv3_hour.csv; maintenance sheets/QAS_L_2022.pdf; maintenance sheets/QAS_Lv3_2024.pdf]
+name = "lufft_2024_now"
+former_name = "unrecorded_3"
+installation_date = "2024-09-01" # analytical yearly boundary
+decommission_date = "NA"
+instrument_type = "OTT Lufft" # as recorded for 2025-09-02
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "unrecorded"
+serial_number = "NA"
+rh_recalibration = false # no saturation edge in the cold
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"

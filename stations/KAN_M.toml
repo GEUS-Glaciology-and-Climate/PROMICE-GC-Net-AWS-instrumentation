@@ -2,84 +2,205 @@
 #
 # All dates below are analytical year-wise diagnostic boundaries only.
 # They are not verified physical RH sensor replacement dates.
+#
+# Visits with nothing recorded about the probe (approach decided 2026-12-14):
+# - HygroClip cell blue, orange or red in Equipment fieldwork.xlsx (replacement planned):
+#   counted as an instrument change, LOW confidence, not confirmed by a maintenance record.
+# - HygroClip cell green (functional): instrument kept unchanged.
+# - Visits in 2011 or earlier: not turned into instrument changes.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2014-09-01
+#  - removed split 2015-09-01
+#  - removed split 2024-01-01
+#  - moved 2012-09-01 -> 2012-05-03
+#  - moved 2018-01-01 -> 2018-08-29
+#  - moved 2023-01-01 -> 2023-08-22
+#  - moved 2025-01-01 -> 2025-08-26
+#  - removed split 2026-01-01 (2026-12-15)
 
 [[sensor]]
-name = "instrument_1"
-installation_date = "2018-01-01" # diagnostic start; exact RH installation date not verified
-decommission_date = "2019-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+name = "hygroclip_2008_2009"
+former_name = "unrecorded_1"
+installation_date = "2008-09-02" # data start
+decommission_date = "2009-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
 serial_number = "NA"
-source_file = "KAN_M_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
 
 [[sensor]]
-name = "instrument_1a"
-installation_date = "2019-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2020-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+name = "hygroclip_2009_2010"
+former_name = "unrecorded_2"
+installation_date = "2009-09-01" # analytical yearly boundary
+decommission_date = "2010-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
 serial_number = "NA"
-source_file = "KAN_M_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
 
 [[sensor]]
-name = "instrument_1b"
-installation_date = "2020-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2021-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+name = "hygroclip_2010_2011"
+former_name = "unrecorded_3"
+installation_date = "2010-09-01" # analytical yearly boundary
+decommission_date = "2011-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
 serial_number = "NA"
-source_file = "KAN_M_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
 
 [[sensor]]
-name = "instrument_1c"
-installation_date = "2021-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2022-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+name = "hygroclip_2011_2012"
+former_name = "unrecorded_4"
+installation_date = "2011-09-01" # analytical yearly boundary
+decommission_date = "2012-05-03" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
 serial_number = "NA"
-source_file = "KAN_M_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
 
 [[sensor]]
-name = "instrument_1d"
-installation_date = "2022-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2023-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+name = "hygroclip_2012_2013"
+former_name = "documented_2012-05-03"
+installation_date = "2012-05-03" # was 2012-09-01
+decommission_date = "2013-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "documented"
 serial_number = "NA"
-source_file = "KAN_M_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Install year in Equipment fieldwork.xlsx, day taken from the visit log"
 
 [[sensor]]
-name = "instrument_1e"
-installation_date = "2023-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2024-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+# Split on 2015-09-01 removed: Workbook: probe year 2013 through the 2016 sheet.
+# Split on 2014-09-01 removed: Workbook: probe year 2013 through the 2016 sheet.
+name = "hygroclip_2013_2018"
+former_name = "unrecorded_6"
+installation_date = "2013-09-01" # analytical yearly boundary
+decommission_date = "2018-08-29" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
 serial_number = "NA"
-source_file = "KAN_M_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
 
 [[sensor]]
-name = "instrument_1f"
-installation_date = "2024-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2025-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+name = "hygroclip_2018_2019"
+former_name = "instrument_1"
+installation_date = "2018-08-29" # was 2018-01-01
+decommission_date = "2019-09-03" # planned replacement, see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "KAN_M_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "medium_assembly_changed_probe_field_empty"
+boundary_reason = "Rotronic assembly changed in 2018 per Equipment fieldwork.xlsx but the HygroClip field was left empty; counted as a probe change (decision of 2026-12-14). Assembly changed, HygroClip field left empty"
 
 [[sensor]]
-name = "instrument_1g"
-installation_date = "2025-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2026-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+name = "hygroclip_2019_2020"
+former_name = "planned_2019-09-03"
+installation_date = "2019-09-03" # planned replacement; was placeholder 2019-01-01
+decommission_date = "2020-09-12" # planned replacement, see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "planned"
 serial_number = "NA"
-source_file = "KAN_M_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_planned_replacement_not_confirmed"
+boundary_reason = "HygroClip replacement planned in Equipment fieldwork.xlsx (blue: routine replacement) for the visit of 2019-09-03; nothing recorded on site, so not confirmed"
 
 [[sensor]]
-name = "instrument_1h"
-installation_date = "2026-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "NA"
-instrument_type = "NA"
+name = "hygroclip_2020_2021"
+former_name = "planned_2020-09-12"
+installation_date = "2020-09-12" # planned replacement; was placeholder 2020-01-01
+decommission_date = "2021-08-21" # planned replacement, see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "planned"
 serial_number = "NA"
-source_file = "KAN_M_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_planned_replacement_not_confirmed"
+boundary_reason = "HygroClip replacement planned in Equipment fieldwork.xlsx (blue: routine replacement) for the visit of 2020-09-12; nothing recorded on site, so not confirmed"
+
+[[sensor]]
+name = "hygroclip_2021_2022"
+former_name = "planned_2021-08-21"
+installation_date = "2021-08-21" # planned replacement; was placeholder 2021-01-01
+decommission_date = "2022-08-24" # planned replacement, see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "planned"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_planned_replacement_not_confirmed"
+boundary_reason = "HygroClip replacement planned in Equipment fieldwork.xlsx (blue: routine replacement) for the visit of 2021-08-21; nothing recorded on site, so not confirmed"
+
+[[sensor]]
+name = "hygroclip_2022_2023"
+former_name = "planned_2022-08-24"
+installation_date = "2022-08-24" # planned replacement; was placeholder 2022-01-01
+decommission_date = "2023-08-22" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "planned"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_planned_replacement_not_confirmed"
+boundary_reason = "HygroClip replacement planned in Equipment fieldwork.xlsx (blue: routine replacement) for the visit of 2022-08-24; nothing recorded on site, so not confirmed"
+
+[[sensor]]
+# Split on 2024-01-01 removed: Status sheet: still the 2023 probe at the 2024-08-27 visit.
+name = "hygroclip_2023_2025"
+former_name = "instrument_1e"
+installation_date = "2023-08-22" # was 2023-01-01
+decommission_date = "2025-08-26" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/Station and Instrument Status.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: status sheet + workbook"
+
+[[sensor]]
+name = "hygroclip_2025_now"
+former_name = "instrument_1g"
+installation_date = "2025-08-26" # was 2025-01-01
+decommission_date = "NA" # 2026-01-01 yearly boundary removed on 2026-12-15 (user decision); station still running
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
+serial_number = "NA"
+source_file = "resources/Station and Instrument Status.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: status sheet"
