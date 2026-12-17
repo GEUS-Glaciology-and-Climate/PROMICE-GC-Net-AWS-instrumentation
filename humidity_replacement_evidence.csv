@@ -1,0 +1,343 @@
+station,date,date_end,level,verdict,confidence,source,note
+CEN2,2022-06-17,,one level,conflict,medium,maintenance sheet,"sheet: lower replaced, upper reused; workbook says the reverse"
+CEN2,2023-06-29,,both,replaced,high,maintenance sheet + workbook,
+CEN2,2024-05-15,,both,replaced,high,"status sheet, confirmed by you 2026-12-14",Vaisala installed
+CEN2,2026-06-09,,both,not_replaced,high,maintenance sheet + status,Lufft only; Vaisala unchanged
+CP1,2022-06-15,,both,replaced,high,maintenance sheet,
+CP1,2023-06-19,,both,replaced,high,field report,sheet Replaced column blank; field report confirms
+CP1,2024-05-25,,both,replaced,high,maintenance sheet,
+CP1,2025-05-09,,both,replaced,high,maintenance sheet,
+CP1,2026-05-08,,both,replaced,high,maintenance sheet,
+DY2,2023-06-19,,both,replaced,high,maintenance sheet,
+DY2,2024-05-20,,both,not_replaced,high,maintenance sheet,
+DY2,2025-05-12,,both,replaced,high,maintenance sheet,
+DY2,2026-04-30,,both,replaced,high,maintenance sheet,
+EGP,2021-08-17,,single,replaced,high,status sheet,
+EGP,2022-01-01,2023-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2021 on the 2023 sheet
+EGP,2022-06-17,,single,replaced,high,your decision 2026-12-15,new instrument stated by you; contradicts workbook (HygroClip 2021)
+EGP,2023-06-21,,single,replaced,high,your decision 2026-12-15,new instrument stated by you; sheet/status said HygroClip reused in a new assembly
+EGP,2024-06-17,,both,replaced,high,your decision 2026-12-15 + first valid t_l/rh_l,new instrument and lower level start; sheet EGP_2024 said Rotronics kept and dated it 2024-06-11
+EGP,2025-06-14,,both,replaced,high,sheet EGP_25 + confirmed by you 2026-12-14,one-level Rotronic replaced by two-level Vaisalas
+EGP,2026-06-16,,lower,replaced,high,maintenance sheet + status,
+EGP,2026-06-16,,upper,not_replaced,high,maintenance sheet,brackets only
+FRE,2021-07-27,,single,replaced,high,status sheet,
+FRE,2025-04-19,,single,replaced,high,sheet FRE_2025,
+HUM,2023-06-30,,both,replaced,high,your decision 2026-12-15,both booms changed per you; workbook still listed 2022
+HUM,2024-05-21,,both,replaced,high,"status sheet, confirmed by you 2026-12-14",Vaisala installed
+HUM,2026-06-06,,both,not_replaced,high,maintenance sheet + status,Lufft only; Vaisala shield replaced
+JAR,2022-08-03,,upper,not_replaced,high,maintenance sheet + workbook,HygroClip N; year 2020 through 2025
+JAR_O,2022-08-03,,upper,installed,high,maintenance sheet,
+JAR_O,2024-08-19,,upper,replaced,high,maintenance sheet,
+JAR_O,2025-08-20,,upper,replaced,medium,field report JAR_2025,'Replaced Lufft at both sites'; paper sheet not ticked
+KAN_B,2012,,single,replaced,high,equipment workbook year (no logged visit),
+KAN_B,2013,,single,replaced,high,equipment workbook year (no logged visit),
+KAN_B,2014,,single,replaced,high,equipment workbook year (no logged visit),
+KAN_B,2015-01-01,2016-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2014 on the 2016 sheet
+KAN_B,2017,,single,replaced,medium,equipment workbook year (no logged visit),"assembly changed, HygroClip field left empty"
+KAN_B,2018,,single,replaced,medium,equipment workbook year (no logged visit),"assembly changed, HygroClip field left empty"
+KAN_B,2023-08-20,,single,replaced,high,status sheet,
+KAN_B,2024-08-22,,single,replaced,high,status sheet + workbook,
+KAN_B,2025-08-31,,single,not_replaced,high,status sheet,still the 2024 probe
+KAN_L,2009-04-02,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+KAN_L,2010-05-15,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+KAN_L,2011-06-03,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+KAN_L,2012-08-22,,single,replaced,high,equipment workbook year + visit log,
+KAN_L,2013-01-01,2016-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2012 on the 2016 sheet
+KAN_L,2014-08-03,,single,possible,low,your guess 2026-12-15,"guessed date: blue cell, no record"
+KAN_L,2015-06-15,,single,possible,low,your guess 2026-12-15,"guessed date: blue cell, no record"
+KAN_L,2016-07-16,,single,possible,low,your instruction 2026-12-15,"visit-log date, green cell"
+KAN_L,2017-09-01,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+KAN_L,2018-08-29,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+KAN_L,2019-09-04,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+KAN_L,2020-09-09,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+KAN_L,2021-08-17,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+KAN_L,2022-08-22,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+KAN_Lv3,2023-08-22,,single,installed,high,status sheet,
+KAN_Lv3,2024-08-23,,single,replaced,high,equipment workbook year + visit log,Lufft year 2024
+KAN_M,2009-04-03,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+KAN_M,2010-05-15,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+KAN_M,2011-04-20,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+KAN_M,2012-05-03,,single,replaced,high,equipment workbook year + visit log,
+KAN_M,2013,,single,replaced,high,equipment workbook year (no logged visit),
+KAN_M,2014-01-01,2016-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2013 on the 2016 sheet
+KAN_M,2016-08-29,,single,not_replaced,low,equipment workbook colour + visit log,no replacement planned (HygroClip cell green: functional)
+KAN_M,2018-08-29,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+KAN_M,2019-09-03,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+KAN_M,2020-09-12,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+KAN_M,2021-08-21,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+KAN_M,2022-08-24,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+KAN_M,2023-08-22,,single,replaced,high,status sheet + workbook,
+KAN_M,2024-01-01,2025-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2023 on the 2025 sheet
+KAN_M,2024-08-27,,single,not_replaced,high,status sheet,still the 2023 probe
+KAN_M,2025-08-26,,single,replaced,high,status sheet,
+KAN_Tv3,2024-05-18,,single,installed,high,sheet,
+KAN_Tv3,2025-05-15,,single,not_replaced,high,sheet KAN_Tv3_2025,
+KAN_U,2012,,both,replaced,high,equipment workbook year (no logged visit),
+KAN_U,2013-04-28,,both,replaced,high,equipment workbook year + visit log,
+KAN_U,2014,,both,replaced,high,equipment workbook year (no logged visit),
+KAN_U,2015-05-04,,both,replaced,high,equipment workbook year + visit log,
+KAN_U,2018-08-28,,both,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+KAN_U,2020-09-08,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+KAN_U,2023-06-08,,both,replaced,high,your decision 2026-12-15,sheet Replaced column blank; you stated a change
+KAN_U,2023-06-08,,both,not_replaced,medium,sheet KAN_U_2023 + workbook,shipped; replaced column blank
+KAN_U,2024-05-27,,both,replaced,high,sheet KAN_U_2024,upgrade to GC-Net v3
+KAN_U,2025-05-16,,both,replaced,high,sheet KAN_U_2025,
+KAN_U,2026-05-06,,both,replaced,high,sheet KAN_U_2026,
+KPC_L,2012-07-19,,single,replaced,medium,equipment workbook year + visit log,visit date marked as guessed in log
+KPC_L,2013-01-01,2016-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2012 on the 2016 sheet
+KPC_L,2016-07-26,,single,replaced,high,sheet KPC_L_2016,
+KPC_L,2019-07-12,,single,replaced,high,sheet KPC_L_2019,
+KPC_L,2020-01-01,2025-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2019 on the 2025 sheet
+KPC_Lv3,2022-05-28,,single,installed,high,sheet,
+KPC_Lv3,2023-01-01,2025-04-01,single,not_replaced,medium,equipment workbook,Lufft year still 2022 on the 2025 sheet
+KPC_U,2012-07-19,,single,replaced,medium,equipment workbook year + visit log,visit date marked as guessed in log
+KPC_U,2013-01-01,2016-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2012 on the 2016 sheet
+KPC_U,2013-07-20,,single,possible,low,your instruction 2026-12-15,day assumed; workbook says no visit
+KPC_U,2014-07-20,,single,possible,low,your instruction 2026-12-15,day assumed; workbook says no visit
+KPC_U,2015-07-20,,single,possible,low,your instruction 2026-12-15,day assumed; workbook says no visit
+KPC_U,2016-07-26,,single,replaced,high,sheet KPC_U_2016,
+KPC_U,2019-07-13,,single,replaced,high,sheet KPC_U_2019,
+KPC_U,2020-01-01,2025-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2019 on the 2025 sheet
+KPC_U,2022-05-28,,single,not_replaced,high,sheet KPC_U_2022,'Not changed'
+KPC_Uv3,2022-05-28,,single,installed,high,sheet,
+KPC_Uv3,2023-01-01,2025-04-01,single,not_replaced,medium,equipment workbook,Lufft year still 2022 on the 2025 sheet
+MIT,2011-08-12,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+MIT,2012-09-05,,single,replaced,high,equipment workbook year + visit log,
+MIT,2013-09-01,,single,replaced,high,sheet MIT_2013,
+MIT,2014-07-31,,single,replaced,high,sheet MIT_2014,
+MIT,2015-08-13,,single,replaced,high,sheet MIT_2015,old TAS_U station set up
+MIT,2016-08-13,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+MIT,2017-07-28,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+MIT,2019,,single,replaced,high,equipment workbook year (no logged visit),HygroClip year 2019 on 2022 and 2023 sheets
+MIT,2020-01-01,2023-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2019 on the 2023 sheet
+MIT,2021-09-04,,single,conflict,low,sheet MIT_2021,HygroClip shipped; workbook still gives 2019 afterwards
+MIT,2023,,single,replaced,high,equipment workbook year (no logged visit) + status sheet visit,HygroClip year 2023
+MIT,2024-01-01,2025-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2023 on the 2025 sheet
+NAE,2023-06-23,,both,replaced,high,maintenance sheet,
+NAE,2024-06-13,,both,replaced,high,"maintenance sheet, confirmed by you 2026-12-14",Vaisala installed
+NAE,2026-06-11,,upper,replaced,high,maintenance sheet,
+NAE,2026-06-11,,lower,not_replaced,high,maintenance sheet,kept old sensor
+NAU,2023-06-18,,both,replaced,high,maintenance sheet,
+NAU,2025-05-10,,both,replaced,high,maintenance sheet,Vaisala installed
+NAU,2026-06-10,,both,not_replaced,high,maintenance sheet,
+NEM,2022-06-20,,both,installed,high,status sheet,
+NEM,2023-07-01,,both,not_replaced,high,workbook,
+NEM,2024-05-16,,both,replaced,high,"status sheet, confirmed by you 2026-12-14",Vaisala installed
+NEM,2026-06-05,,both,replaced,high,maintenance sheet + status,
+NSE,2022-06-23,,upper,conflict,medium,maintenance sheet vs workbook,sheet: upper replaced; workbook 2023 still gives 2021
+NSE,2023-06-09,,both,replaced,high,maintenance sheet,
+NSE,2024-05-21,,both,replaced,high,maintenance sheet,
+NSE,2025-05-20,,both,replaced,high,maintenance sheet,
+NSE,2026-05-01,,both,replaced,high,maintenance sheet,
+NUK_B,2023-10-02,,single,installed,high,sheet,
+NUK_K,2019-09-18,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+NUK_K,2020,,single,replaced,medium,equipment workbook year (no logged visit),"assembly changed, HygroClip field left empty"
+NUK_K,2023-09-21,,single,replaced,high,sheet NUK_K_2023,
+NUK_K,2025-09-18,,single,not_replaced,high,sheet NUK_K_2025,not opened
+NUK_L,2008-07-30,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+NUK_L,2009-08-24,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+NUK_L,2010-07-25,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+NUK_L,2011-08-25,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+NUK_L,2012-08-28,,single,replaced,high,equipment workbook year + visit log,
+NUK_L,2013-07-23,,single,replaced,high,equipment workbook year + visit log,
+NUK_L,2014-07-26,,single,replaced,high,equipment workbook year + visit log,
+NUK_L,2015-07-23,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+NUK_L,2017-04-27,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+NUK_L,2018-07-30,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+NUK_L,2019-09-18,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+NUK_L,2020-08-28,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+NUK_L,2022-08-19,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+NUK_Lv3,2025-06-07,,single,installed,high,sheet,
+NUK_Lv3,2026-06-22,,single,replaced,high,sheet,Lufft broken
+NUK_N,2011-08-23,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+NUK_N,2012-08-28,,single,replaced,high,equipment workbook year + visit log,
+NUK_N,2013-01-01,2014-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2012 on the 2014 sheet
+NUK_N,2014-07-26,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+NUK_U,2008-07-30,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+NUK_U,2009-08-24,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+NUK_U,2010-07-23,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+NUK_U,2011-08-23,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+NUK_U,2012-08-27,,single,replaced,high,equipment workbook year + visit log,
+NUK_U,2013-07-22,,single,replaced,high,equipment workbook year + visit log,
+NUK_U,2014-07-25,,single,replaced,high,equipment workbook year + visit log,
+NUK_U,2015-07-22,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+NUK_U,2017,,single,replaced,medium,equipment workbook year (no logged visit),"assembly changed, HygroClip field left empty"
+NUK_U,2018-07-30,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+NUK_U,2019,,single,replaced,medium,equipment workbook year (no logged visit),"assembly changed, HygroClip field left empty"
+NUK_U,2020-08-31,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+NUK_U,2022-08-19,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+NUK_Uv3,2021-01-01,2022-04-01,single,not_replaced,medium,equipment workbook,Lufft year still 2020 on the 2022 sheet
+NUK_Uv3,2022-08-19,,single,replaced,high,equipment workbook year + visit log,Lufft year 2022
+NUK_Uv3,2023-08-18,,single,replaced,high,equipment workbook year + visit log,Lufft year 2023
+NUK_Uv3,2024-01-01,2025-04-01,single,not_replaced,medium,equipment workbook,Lufft year still 2023 on the 2025 sheet
+NUK_Uv3,2025-06-07,,single,replaced,high,sheet NUK_Uv3_2025,
+NUK_Uv3,2026-06-24,,single,replaced,high,sheet NUK_Uv3_2026,
+QAS_A,2013-08-15,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+QAS_L,2008-08-07,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+QAS_L,2009-08-31,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+QAS_L,2010-07-19,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+QAS_L,2011-08-10,,single,replaced,high,equipment workbook year + visit log,
+QAS_L,2012-01-01,2013-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2011 on the 2013 sheet
+QAS_L,2013-08-16,,single,replaced,high,equipment workbook year + visit log,
+QAS_L,2014-01-01,2015-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2013 on the 2015 sheet
+QAS_L,2014-08-23,,single,not_replaced,high,equipment workbook year + visit log,year still 2013 on 2015 sheet
+QAS_L,2015-08-21,,single,replaced,high,equipment workbook year + visit log,
+QAS_L,2016-08-11,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+QAS_L,2018-08-27,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+QAS_L,2019-08-21,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+QAS_L,2021-09-01,,single,replaced,high,sheet QAS_L_2021,
+QAS_L,2022-08-29,,single,replaced,high,sheet QAS_L_2022,
+QAS_L,2023-09-01,,single,replaced,high,equipment workbook year + visit log,v2 HygroClip year 2023
+QAS_Lv3,2022-08-29,,single,installed,high,sheet,
+QAS_Lv3,2023-09-01,,single,replaced,high,equipment workbook year + visit log,Lufft year 2023
+QAS_Lv3,2024-01-01,2025-04-01,single,not_replaced,medium,equipment workbook,Lufft year still 2023 on the 2025 sheet
+QAS_Lv3,2024-09-01,,single,conflict,low,sheet QAS_Lv3_2024,"ticked replaced, but workbook 2025 still gives Lufft 2023"
+QAS_Lv3,2025-09-02,,single,not_replaced,high,sheet QAS_L_2025,T/hum N / N
+QAS_M,2017-08-24,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+QAS_M,2018-08-31,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+QAS_M,2020-09-01,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+QAS_M,2021-08-31,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+QAS_M,2022-08-30,,single,replaced,high,sheet QAS_M_2022,
+QAS_Mv3,2023-09-01,,single,installed,high,status sheet,
+QAS_Mv3,2024-01-01,2025-04-01,single,not_replaced,medium,equipment workbook,Lufft year still 2023 on the 2025 sheet
+QAS_Mv3,2024-09-01,,single,not_replaced,high,sheet QAS_Mv3_2024,
+QAS_Mv3,2025-09-05,,single,replaced,medium,sheet QAS_M_2025,
+QAS_U,2009-08-31,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+QAS_U,2010-07-20,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+QAS_U,2011-08-11,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+QAS_U,2012-08-17,,single,replaced,high,equipment workbook year + visit log,
+QAS_U,2013-08-15,,single,replaced,high,equipment workbook year + visit log,
+QAS_U,2014-01-01,2015-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2013 on the 2015 sheet
+QAS_U,2014-08-22,,single,not_replaced,medium,equipment workbook year + visit log,year still 2013 on 2015 sheet; form itself ambiguous
+QAS_U,2015-08-23,,single,replaced,high,equipment workbook year + visit log,
+QAS_U,2016-08-11,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell orange: unknown, buy or take from pool)"
+QAS_U,2017-08-24,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell orange: unknown, buy or take from pool)"
+QAS_U,2018-08-31,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell orange: unknown, buy or take from pool)"
+QAS_U,2019-08-30,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+QAS_U,2021-09-01,,single,not_replaced,high,sheet QAS_U_2021,'Hygroclip ... unchanged'
+QAS_U,2022-08-31,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+QAS_Uv3,2021-01-01,2022-04-01,single,not_replaced,medium,equipment workbook,Lufft year still 2020 on the 2022 sheet
+QAS_Uv3,2021-09-02,,single,conflict,low,sheet QAS_U_2021,'Lufft replaced' written; workbook 2022 gives Lufft 2020
+QAS_Uv3,2022-08-31,,single,replaced,high,sheet + workbook,rewired v3 station installed
+QAS_Uv3,2023-08-31,,single,replaced,high,equipment workbook year + visit log,Lufft year 2023
+QAS_Uv3,2024-01-01,2025-04-01,single,not_replaced,medium,equipment workbook,Lufft year still 2023 on the 2025 sheet
+QAS_Uv3,2024-09-01,,single,not_replaced,high,sheet QAS_Uv3_2024,N on both 08-27 and 09-01
+QAS_Uv3,2025-09-05,,single,replaced,high,sheet QAS_U_2025,
+SCO_L,2010-07-26,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+SCO_L,2012,,single,replaced,high,equipment workbook year (no logged visit),
+SCO_L,2013-01-01,2016-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2012 on the 2016 sheet
+SCO_L,2014-08-09,,single,not_replaced,high,"sheet SCO_L_2014 + workbook, confirmed by you","kept its own HygroClip, serial 60835530"
+SCO_L,2017-08-06,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+SCO_L,2020-07-26,,single,replaced,high,equipment workbook year + visit log,HygroClip year 2020
+SCO_L,2021-01-01,2023-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2020 on the 2023 sheet
+SCO_Lv3,2024-08-12,,single,installed,high,sheet,
+SCO_U,2010-07-26,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+SCO_U,2012-08-28,,single,replaced,high,equipment workbook year + visit log,
+SCO_U,2013-01-01,2016-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2012 on the 2016 sheet
+SCO_U,2014-08-10,,single,not_replaced,high,"sheet SCO_U_2014 + workbook, confirmed by you","kept its own HygroClip, serial 60837623"
+SCO_U,2017-08-04,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+SCO_U,2020-07-26,,single,replaced,high,equipment workbook year + visit log,HygroClip year 2020
+SCO_U,2021-01-01,2023-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2020 on the 2023 sheet
+SCO_Uv3,2024-08-13,,single,installed,high,sheet,
+SDL,2022-06-23,,both,not_replaced,high,maintenance sheet,
+SDL,2023-06-15,,both,replaced,high,maintenance sheet,
+SDL,2024-05-24,,both,replaced,high,maintenance sheet,
+SDL,2025-05-20,,both,replaced,high,maintenance sheet,
+SDL,2026-05-07,,both,replaced,high,maintenance sheet,
+SDM,2023-06-11,,both,replaced,high,maintenance sheet,
+SDM,2024-05-23,,both,replaced,high,"maintenance sheet, confirmed by you 2026-12-14",Vaisala installed
+SDM,2025-05-19,,both,not_replaced,high,maintenance sheet,upper Lufft only
+SDM,2026-05-03,,lower,replaced,high,maintenance sheet,
+SDM,2026-05-03,,upper,not_replaced,high,maintenance sheet,old upper Vaisala reused
+SWC,2022-08-02,,upper,not_replaced,high,maintenance sheet + workbook,HygroClip N; year 2020 through 2025
+SWC_O,2022-08-02,,upper,installed,high,maintenance sheet,
+SWC_O,2024-08-20,,upper,conflict,low,maintenance sheet vs workbook,box struck through; workbook gives 2024
+SWC_O,2025-08-20,,upper,replaced,medium,field report JAR_2025,
+TAS_A,2013-08-29,,single,installed,high,sheet TAS_A_2013,
+TAS_A,2014-08-01,,single,replaced,high,sheet TAS_A_2014,
+TAS_A,2015-01-01,2016-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2014 on the 2016 sheet
+TAS_A,2015-08-13,,single,not_replaced,high,sheet TAS_A_2015,same serial
+TAS_A,2016-08-12,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+TAS_A,2018-09-01,,single,possible,medium,sheet TAS_A_2019 + visit log,serials found in 2019 are newer than June 2018
+TAS_A,2019-05-01,,single,replaced,high,sheet TAS_A_2019,
+TAS_A,2021-09-07,,single,replaced,high,sheet TAS_A_2021,
+TAS_A,2022-09-03,,single,replaced,high,sheet TAS_A_2022,station had collapsed
+TAS_A,2023-08-10,,single,not_replaced,high,sheet TAS_A_2023,"new sensor read zero, old one put back"
+TAS_A,2024-09-11,,single,installed,high,sheet TAS_A_2024,v3 Lufft; belongs to TAS_Av3
+TAS_Av3,2025-09-08,,single,replaced,high,status sheet + your decision 2026-12-15,yearly change stated by you
+TAS_Av3,2026-09-08,,single,possible,low,your decision 2026-12-15,"assumed date, one year after the 2025 visit; no 2026 visit recorded"
+TAS_L,2010-08-05,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+TAS_L,2011-08-09,,single,replaced,high,equipment workbook year + visit log,
+TAS_L,2012-01-01,2013-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2011 on the 2013 sheet
+TAS_L,2013-08-27,,single,replaced,high,sheet TAS_L_2013,
+TAS_L,2014-08-03,,single,replaced,high,sheet TAS_L_2014,
+TAS_L,2015-08-11,,single,replaced,high,sheet TAS_L_2015,
+TAS_L,2016-08-12,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+TAS_L,2017-07-27,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+TAS_L,2019,,single,replaced,medium,equipment workbook year (no logged visit),"assembly changed, HygroClip field left empty"
+TAS_L,2021-09-07,,single,replaced,high,sheet TAS_L_2021,
+TAS_L,2022-09-03,,single,replaced,high,sheet TAS_L_2022,
+TAS_L,2023-08-10,,single,replaced,high,status sheet + workbook,
+TAS_L,2024-01-01,2025-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2023 on the 2025 sheet
+TAS_L,2024-09-11,,single,replaced,high,sheet + status sheet,
+TAS_L,2025-09-06,,single,replaced,high,status sheet,
+TAS_U,2010-08-06,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+TAS_U,2011-08-09,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+TAS_U,2012-05-04,,single,not_replaced,low,equipment workbook colour + visit log,no replacement planned (HygroClip cell green: functional)
+TAS_U,2012-09-05,,single,replaced,medium,equipment workbook year + visit log,"two 2012 visits (05-04, 09-05)"
+TAS_U,2013-08-29,,single,replaced,high,sheet TAS_U_2013,
+TAS_U,2014-08-03,,single,replaced,high,sheet TAS_U_2014,
+THU_L,2012,,single,replaced,high,equipment workbook year (no logged visit),
+THU_L,2013-01-01,2014-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2012 on the 2014 sheet
+THU_L,2014-09-13,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+THU_L,2016-07-22,,single,not_replaced,low,equipment workbook colour + visit log,no replacement planned (HygroClip cell green: functional)
+THU_L,2019,,single,replaced,medium,equipment workbook year (no logged visit),"assembly changed, HygroClip field left empty"
+THU_L,2021-09-05,,single,replaced,high,status sheet,
+THU_L,2022-05-16,,single,replaced,high,status sheet,
+THU_L,2023-05-31,,single,not_replaced,high,sheet THU_L_2023 + status,not in shipment
+THU_L,2024-05-10,,single,conflict,low,workbook vs status,workbook gives HygroClip 2024; status sheet still 2022
+THU_L2,2022-05-16,,single,installed,high,status sheet,
+THU_L2,2023-05-31,,single,replaced,high,your decision 2026-12-15,"change stated by you; sheet THU_L2_2023: replaced blank, HygroClip N"
+THU_L2,2024-05-10,,single,replaced,high,status sheet + workbook,
+THU_U,2012,,single,replaced,high,equipment workbook year (no logged visit),
+THU_U,2013-01-01,2014-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2012 on the 2014 sheet
+THU_U,2014-09-15,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+THU_U,2016-07-21,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+THU_U,2018-05-22,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+THU_U2,2018-05-22,,single,installed,high,status sheet,
+THU_U2,2019-05-22,,single,possible,low,your statement 2026-12-15,visit in 2019 stated by you; date assumed
+THU_U2,2021-07-01,,single,possible,low,your guess 2026-12-15,"guessed date: blue cell, no record"
+THU_U2,2022-05-17,,single,possible,low,your guess 2026-12-15,"guessed date: blue cell, no record"
+THU_U2,2023-06-01,,single,possible,low,your guess 2026-12-15,"guessed date: blue cell, no record"
+TUN,2023-06-20,,both,replaced,high,maintenance sheet,
+TUN,2024-06-16,,both,replaced,high,"status sheet, confirmed by you 2026-12-14",Vaisala installed
+TUN,2026-06-19,,lower,replaced,high,maintenance sheet + status,
+TUN,2026-06-19,,upper,conflict,low,maintenance sheet vs status,upper not ticked; status gives 2026
+UPE_L,2011-07-20,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+UPE_L,2012-08-12,,single,replaced,high,equipment workbook year + visit log,
+UPE_L,2013-08-02,,single,replaced,high,equipment workbook year + visit log,
+UPE_L,2014-01-01,2015-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2013 on the 2015 sheet
+UPE_L,2015-08-01,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell red: kaput or strange values)"
+UPE_L,2017-08-25,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+UPE_L,2018-08-04,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+UPE_L,2020-08-10,,single,replaced,high,status sheet,
+UPE_L,2023-08-07,,single,replaced,high,status sheet + workbook,
+UPE_L,2024-01-01,2025-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2023 on the 2025 sheet
+UPE_U,2011-07-29,,single,no_record,none,visit log,"visited, nothing recorded on the humidity probe"
+UPE_U,2012-08-05,,single,replaced,high,equipment workbook year + visit log,
+UPE_U,2013-08-05,,single,conflict,low,workbook,sheets disagree: 2009 vs 2013
+UPE_U,2014-01-01,2015-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2013 on the 2015 sheet
+UPE_U,2015-08-03,,single,replaced,low,equipment workbook colour + visit log,"replacement planned, not confirmed (HygroClip cell blue: routine replacement)"
+UPE_U,2017-08-25,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+UPE_U,2018-08-04,,single,replaced,medium,equipment workbook year + visit log,"assembly changed, HygroClip field left empty"
+UPE_U,2020-08-08,,single,replaced,high,status sheet,"status sheet writes 2020-07-08, log 2020-08-08"
+UPE_U,2023-08-07,,single,replaced,high,sheet UPE_U_2023 + status,
+UPE_U,2024-01-01,2025-04-01,single,not_replaced,medium,equipment workbook,HygroClip year still 2023 on the 2025 sheet
+WEG_L,2023,,single,replaced,high,equipment workbook year (no logged visit),"Lufft year 2023, station dates from 2022"
+ZAC_A,2025-04-22,,lower,replaced,high,sheet ZAC_A_2025,lower only
+ZAC_L,2012-04-15,,single,replaced,high,sheet ZAK_M_2012,
+ZAC_L,2015-04-20,,single,replaced,high,sheet ZAK_M_2015,
+ZAC_Lv3,2025-04-29,,single,not_replaced,high,sheet,
+ZAC_U,2012-04,,single,replaced,high,sheet ZAK_T_2012,
+ZAC_U,2015-04-26,,single,replaced,high,sheet ZAK_T_2015,
+ZAC_Uv3,2025-04-18,,single,not_replaced,high,sheet,no Lufft installed at all

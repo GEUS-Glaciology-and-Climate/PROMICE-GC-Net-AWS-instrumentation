@@ -14,12 +14,190 @@
 # The reviewed record does not clearly establish an RH/T
 # replacement on either date. Therefore, neither maintenance
 # date is introduced as a physical instrument boundary.
+#
+# Visits with nothing recorded about the probe (approach decided 2026-12-14):
+# - HygroClip cell blue, orange or red in Equipment fieldwork.xlsx (replacement planned):
+#   counted as an instrument change, LOW confidence, not confirmed by a maintenance record.
+# - HygroClip cell green (functional): instrument kept unchanged.
+# - Visits in 2011 or earlier: not turned into instrument changes.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - added 2011-08-25 (medium)
+#  - added 2012-08-28 (high)
+#  - added 2013-07-23 (high)
+#  - added 2014-07-26 (high)
+#  - added 2015-07-23 (medium)
+#  - added 2017-04-27 (medium)
+#  - added 2019-09-18 (medium)
+
+# rh_recalibration = false: the humidity of these instruments is not recalibrated. In the
+# humidity recalibration (PROMICE-AWS-diagnostic/rh_recalibration_fit.py) the upper envelope of
+# the humidity against air temperature is brought to 100 % wrt ice. The data of NUK_L are judged
+# good enough without it (user decision 2026-12-15). Remove the line to allow a fit.
 
 [[sensor]]
-name = "instrument_1"
+name = "hygroclip_2007_2011"
+former_name = "instrument_1"
 installation_date = "2007-08-20" # CSV data-start boundary only
-decommission_date = "NA"
-instrument_type = "NA"
+decommission_date = "2011-08-25" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
+rh_recalibration = false # judged unbiased, not recalibrated
 source_file = "NUK_L_hour.csv; maintenance sheets/NUK_L_2023.pdf"
 parsing_confidence = "csv_data_start_reviewed; 2023_maintenance_dates_reviewed_no_confirmed_RH_replacement"             
+
+[[sensor]]
+name = "hygroclip_2011_2012"
+former_name = "documented_2011-08-25"
+installation_date = "2011-08-25"
+decommission_date = "2012-08-28" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "documented"
+serial_number = "NA"
+rh_recalibration = false # judged unbiased, not recalibrated
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "medium_assembly_changed_probe_field_empty"
+boundary_reason = "Rotronic assembly changed in 2011 per Equipment fieldwork.xlsx but the HygroClip field was left empty; counted as a probe change (decision of 2026-12-14)"
+
+[[sensor]]
+name = "hygroclip_2012_2013"
+former_name = "documented_2012-08-28"
+installation_date = "2012-08-28"
+decommission_date = "2013-07-23" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "documented"
+serial_number = "NA"
+rh_recalibration = false # judged unbiased, not recalibrated
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Install year in Equipment fieldwork.xlsx, day taken from the visit log"
+
+[[sensor]]
+name = "hygroclip_2013_2014"
+former_name = "documented_2013-07-23"
+installation_date = "2013-07-23"
+decommission_date = "2014-07-26" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "documented"
+serial_number = "NA"
+rh_recalibration = false # judged unbiased, not recalibrated
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Install year in Equipment fieldwork.xlsx, day taken from the visit log"
+
+[[sensor]]
+name = "hygroclip_2014_2015"
+former_name = "documented_2014-07-26"
+installation_date = "2014-07-26"
+decommission_date = "2015-07-23" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "documented"
+serial_number = "NA"
+rh_recalibration = false # judged unbiased, not recalibrated
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Install year in Equipment fieldwork.xlsx, day taken from the visit log"
+
+[[sensor]]
+name = "hygroclip_2015_2017"
+former_name = "documented_2015-07-23"
+installation_date = "2015-07-23"
+decommission_date = "2017-04-27" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "documented"
+serial_number = "NA"
+rh_recalibration = false # judged unbiased, not recalibrated
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "medium_assembly_changed_probe_field_empty"
+boundary_reason = "Rotronic assembly changed in 2015 per Equipment fieldwork.xlsx but the HygroClip field was left empty; counted as a probe change (decision of 2026-12-14)"
+
+[[sensor]]
+name = "hygroclip_2017_2018"
+former_name = "documented_2017-04-27"
+installation_date = "2017-04-27"
+decommission_date = "2018-07-30" # planned replacement, see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "documented"
+serial_number = "NA"
+rh_recalibration = false # judged unbiased, not recalibrated
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "medium_assembly_changed_probe_field_empty"
+boundary_reason = "Rotronic assembly changed in 2017 per Equipment fieldwork.xlsx but the HygroClip field was left empty; counted as a probe change (decision of 2026-12-14)"
+
+[[sensor]]
+name = "hygroclip_2018_2019"
+former_name = "planned_2018-07-30"
+installation_date = "2018-07-30" # planned replacement, not confirmed
+decommission_date = "2019-09-18" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "planned"
+serial_number = "NA"
+rh_recalibration = false # judged unbiased, not recalibrated
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_planned_replacement_not_confirmed"
+boundary_reason = "HygroClip replacement planned in Equipment fieldwork.xlsx (blue: routine replacement) for the visit of 2018-07-30; nothing recorded on site, so not confirmed"
+
+[[sensor]]
+name = "hygroclip_2019_2020"
+former_name = "documented_2019-09-18"
+installation_date = "2019-09-18"
+decommission_date = "2020-08-28" # planned replacement, see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "documented"
+serial_number = "NA"
+rh_recalibration = false # judged unbiased, not recalibrated
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "medium_assembly_changed_probe_field_empty"
+boundary_reason = "Rotronic assembly changed in 2019 per Equipment fieldwork.xlsx but the HygroClip field was left empty; counted as a probe change (decision of 2026-12-14)"
+
+[[sensor]]
+name = "hygroclip_2020_2022"
+former_name = "planned_2020-08-28"
+installation_date = "2020-08-28" # planned replacement, not confirmed
+decommission_date = "2022-08-19" # planned replacement, see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "planned"
+serial_number = "NA"
+rh_recalibration = false # judged unbiased, not recalibrated
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_planned_replacement_not_confirmed"
+boundary_reason = "HygroClip replacement planned in Equipment fieldwork.xlsx (blue: routine replacement) for the visit of 2020-08-28; nothing recorded on site, so not confirmed"
+
+[[sensor]]
+name = "hygroclip_2022_2025"
+former_name = "planned_2022-08-19"
+installation_date = "2022-08-19" # planned replacement, not confirmed
+decommission_date = "2025-06-07" # v2 station taken down
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "planned"
+serial_number = "NA"
+rh_recalibration = false # judged unbiased, not recalibrated
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_planned_replacement_not_confirmed"
+boundary_reason = "HygroClip replacement planned in Equipment fieldwork.xlsx (blue: routine replacement) for the visit of 2022-08-19; nothing recorded on site, so not confirmed"
+
+# v2 station taken down on 2025-06-07 (Station and Instrument Status.xlsx / PROMICE_maintenance.xlsx); open end date closed on 2026-12-15 (decision of 2026-12-15). Any v3 sensor belongs in NUK_Lv3.toml.

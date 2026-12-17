@@ -46,6 +46,40 @@ variants, etc.):
 To fix a wrong station/year assignment or bring a flagged file back into scope, edit
 `maintenance_sheets_classification.csv` and re-run the script.
 
+## Instrument entries in `stations/*.toml`
+
+Each `[[sensor]]` entry is one temperature/humidity assembly over one period.
+
+- `name`: `<type>_<first year>_<last year>`, e.g. `hygroclip_2008_2009`, `lufft_2021_2022`,
+  `vaisala_2025_now` (`now` while installed). Two entries of one station that would get the
+  same name get a `_b`, `_c`... suffix. The name carries no date or documentation information:
+  the precise dates are in `installation_date` and `decommission_date`.
+- `former_name`: the name before the renaming (`instrument_3`, `documented_2012-08-28`,
+  `unrecorded_2`, `planned_...`, `guessed_...`), kept so that older notes and figures can be
+  traced.
+- `instrument_type` / `instrument_model`: `Rotronic HygroClip` (`HC2A-S3 or HC2`), `OTT Lufft`
+  (`WS401`) or `Vaisala` (`HMP155E`). The model is the nominal one of the type, not a
+  verified serial number.
+- `instrument_type_source`: `recorded` if a maintenance sheet or status sheet names the
+  type, otherwise how it was inferred. The rule is the datalogger in the aws-l0 raw
+  configuration (`raw/config/<station>.toml`, `logger_type` of the file covering the
+  installation year): CR1000 has a HygroClip, CR1000X has a Lufft or a Vaisala. On a CR1000X a
+  Vaisala is assumed only from the first recorded Vaisala of the station onward, a Lufft
+  before it. `unknown` where no logger information exists (LYN_T, NUK_B, NUK_P, ORO).
+- `documentation_status`: `documented` (a record gives the date), `recorded` (the entry comes
+  from a maintenance sheet or the start of the data), `planned` (a replacement was planned,
+  not confirmed), `guessed`, `assumed`, `unrecorded` (analytical boundary only, no record of
+  an instrument change). The details are in `date_confidence` / `parsing_confidence` and
+  `boundary_reason`.
+- `rh_recalibration = false`: the humidity of the instrument is not recalibrated, the
+  humidity recalibration fit writes no curve for it.
+
+Sensor types (Fausto et al., 2021, and the 2026 ESSD update): the HygroClip HC2A-S3 (or
+HC2) measures relative humidity next to the Pt100 in the aspirated radiation shield, accuracy
++-0.8 %. The OTT Lufft WS401 has a temperature-compensated capacitive humidity sensor in an
+aspirated enclosure, 0-100 %, +-2 % between 10 and 90 % at 20 degC. The Vaisala HMP155E
+measures 0-100 % with an accuracy of up to +-1 % between -80 and +60 degC.
+
 ## Roadmap
 
 - Extend coverage beyond maintenance sheets to other instrumentation records (station

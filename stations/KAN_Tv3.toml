@@ -12,12 +12,22 @@
 # HygroClip T/hum assembly = N
 #
 # Therefore the 2025 visit does not create a new RH/T boundary.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2024-07-01
 
 [[sensor]]
-name = "instrument_1"
-installation_date = "2024-07-01"
+# Split on 2024-07-01 removed: No visit between May 2024 and May 2025. [sources of the removed entry: maintenance sheets/KAN_Tv3_2024.pdf; maintenance sheets/KAN_Tv3_2025.pdf]
+name = "lufft_2024_now"
+former_name = "unrecorded_1"
+installation_date = "2024-05-18" # data start
 decommission_date = "NA"
-instrument_type = "Temperature/humidity assembly"
+instrument_type = "OTT Lufft" # as recorded for 2024-07-01
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "unrecorded"
 serial_number = "NA"
-source_file = "maintenance sheets/KAN_Tv3_2024.pdf; maintenance sheets/KAN_Tv3_2025.pdf"
-parsing_confidence = "filename_year_reviewed; 2025_maintenance_reviewed_no_RH_replacement"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"

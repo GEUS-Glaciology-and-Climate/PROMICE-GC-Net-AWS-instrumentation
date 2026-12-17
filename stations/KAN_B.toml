@@ -3,48 +3,192 @@
 # IMPORTANT:
 # All dates below are analytical year-wise diagnostic boundaries only.
 # They are not verified physical RH instrument-change dates.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2015-09-01
+#  - removed split 2025-01-01
+#  - moved 2023-01-01 -> 2023-08-20
+#  - moved 2024-01-01 -> 2024-08-22
 
 [[sensor]]
-name = "instrument_1"
+name = "hygroclip_2011_2012"
+former_name = "unrecorded_1"
+installation_date = "2011-04-13" # data start
+decommission_date = "2012-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2012_2013"
+former_name = "unrecorded_2"
+installation_date = "2012-09-01" # analytical yearly boundary
+decommission_date = "2013-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2013_2014"
+former_name = "unrecorded_3"
+installation_date = "2013-09-01" # analytical yearly boundary
+decommission_date = "2014-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+# Split on 2015-09-01 removed: Workbook 2016: probe still 2014.
+name = "hygroclip_2014_2016"
+former_name = "unrecorded_4"
+installation_date = "2014-09-01" # analytical yearly boundary
+decommission_date = "2016-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2016_2017"
+former_name = "unrecorded_6"
+installation_date = "2016-09-01" # analytical yearly boundary
+decommission_date = "2017-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2017_2018"
+former_name = "unrecorded_7"
+installation_date = "2017-09-01" # analytical yearly boundary
+decommission_date = "2018-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2018_2019"
+former_name = "unrecorded_8"
+installation_date = "2018-09-01" # analytical yearly boundary
+decommission_date = "2019-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2019_2020"
+former_name = "unrecorded_9"
+installation_date = "2019-09-01" # analytical yearly boundary
+decommission_date = "2020-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2020_2022"
+former_name = "unrecorded_10"
+installation_date = "2020-09-01" # analytical yearly boundary
+decommission_date = "2022-01-01" # start of the next recorded period
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2022_2023"
+former_name = "instrument_1"
 installation_date = "2022-01-01" # diagnostic start; exact RH installation date not verified
-decommission_date = "2023-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+decommission_date = "2023-08-20" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "KAN_B_hour.csv"
 parsing_confidence = "diagnostic_boundary_not_physically_verified"
 
 [[sensor]]
-name = "instrument_1a"
-installation_date = "2023-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2024-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+name = "hygroclip_2023_2024"
+former_name = "instrument_1a"
+installation_date = "2023-08-20" # was 2023-01-01
+decommission_date = "2024-08-22" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "KAN_B_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "resources/Station and Instrument Status.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: status sheet"
 
 [[sensor]]
-name = "instrument_1b"
-installation_date = "2024-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2025-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "KAN_B_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
-
-[[sensor]]
-name = "instrument_1c"
-installation_date = "2025-01-01" # year-wise diagnostic boundary; physical instrument change not verified
+# Split on 2025-01-01 removed: Status sheet: still the 2024 probe at the 2025-08-31 visit.
+name = "hygroclip_2024_2026"
+former_name = "instrument_1b"
+installation_date = "2024-08-22" # was 2024-01-01
 decommission_date = "2026-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "KAN_B_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "resources/Equipment fieldwork.xlsx; resources/Station and Instrument Status.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: status sheet + workbook"
 
 [[sensor]]
-name = "instrument_1d"
+name = "hygroclip_2026_now"
+former_name = "instrument_1d"
 installation_date = "2026-01-01" # year-wise diagnostic boundary; physical instrument change not verified
 decommission_date = "NA"
-instrument_type = "NA"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "KAN_B_hour.csv"
 parsing_confidence = "diagnostic_boundary_not_physically_verified"

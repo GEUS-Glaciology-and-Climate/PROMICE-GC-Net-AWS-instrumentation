@@ -23,7 +23,8 @@
 
 
 [[sensor]]
-name = "instrument_1"
+name = "hygroclip_2020_now"
+former_name = "instrument_1"
 
 # GUESS - CSV data-start boundary only.
 # Exact physical RH installation date not verified.
@@ -32,7 +33,10 @@ installation_date = "2020-04-18"
 # No verified physical RH decommission date.
 decommission_date = "NA"
 
-instrument_type = "NA"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "UWN_hour.csv"
 parsing_confidence = "csv_data_start_reviewed"

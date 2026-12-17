@@ -1,7 +1,8 @@
 # First-draft instrument database for STA
 
 [[sensor]]
-name = "instrument_1"
+name = "vaisala_2026_now"
+former_name = "instrument_1"
 
 # Source: STA_2026.pdf
 # Complete installation of a new GC-Net v4 station.
@@ -10,6 +11,9 @@ installation_date = "2026-06-12"
 decommission_date = "NA"
 
 instrument_type = "Vaisala"
+instrument_model = "HMP155E"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/STA_2026.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"

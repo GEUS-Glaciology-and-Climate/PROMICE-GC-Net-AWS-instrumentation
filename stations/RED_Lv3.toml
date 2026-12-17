@@ -23,7 +23,8 @@
 
 
 [[sensor]]
-name = "instrument_1"
+name = "lufft_2024_now"
+former_name = "instrument_1"
 
 #CSV data-start boundary only.
 # Exact physical RH installation date not verified.
@@ -32,7 +33,10 @@ installation_date = "2024-08-11"
 # No verified physical RH decommission date.
 decommission_date = "NA"
 
-instrument_type = "NA"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from the v3 station name (CR1000X), no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "RED_Lv3_hour.csv"
 parsing_confidence = "csv_data_start_reviewed"

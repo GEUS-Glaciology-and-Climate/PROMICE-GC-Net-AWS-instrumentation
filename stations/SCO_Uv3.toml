@@ -7,8 +7,15 @@
 # First Level-2 CSV timestamp:
 # 2024-08-13 14:00:00
 
+# rh_recalibration = false: the humidity of these instruments is not recalibrated. In the
+# humidity recalibration (PROMICE-AWS-diagnostic/rh_recalibration_fit.py) the upper envelope of
+# the humidity against air temperature is brought to 100 % wrt ice. Here the envelope reaches
+# 100 % only near the melting point and falls steadily toward colder air, with no sharp upper
+# limit, so the dry air is taken as real and not as a sensor bias. Remove the line to allow a fit.
+
 [[sensor]]
-name = "instrument_1"
+name = "lufft_2024_now"
+former_name = "instrument_1"
 
 # Source: SCO_U_2024.pdf
 # Maintenance date: 2024-08-13
@@ -17,7 +24,11 @@ installation_date = "2024-08-13"
 
 decommission_date = "NA"
 
-instrument_type = "Temperature/humidity assembly"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
+rh_recalibration = false # no saturation edge in the cold
 source_file = "SCO_Uv3_hour.csv; maintenance sheets/SCO_U_2024.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"

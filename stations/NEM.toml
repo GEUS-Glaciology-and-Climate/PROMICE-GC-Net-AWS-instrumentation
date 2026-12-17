@@ -1,44 +1,66 @@
-[[sensor]]
-name = "instrument_1"
-installation_date = "2022-07-01"
-decommission_date = "2023-07-01" # year-wise diagnostic split; review required
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "NEM_2022.pdf"
-parsing_confidence = "installation_reviewed; decommission_review_required"
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2023-07-01
+#  - removed split 2025-07-01
+#  - moved 2022-07-01 -> 2022-06-20
+#  - moved 2024-07-01 -> 2024-05-16
+#  - moved 2026-07-01 -> 2026-06-05
 
 [[sensor]]
-name = "instrument_1a"
-installation_date = "2023-07-01" # year-wise diagnostic split; review required
-decommission_date = "2024-07-01" # year-wise diagnostic split; review required
-instrument_type = "NA"
+name = "lufft_2021_2022"
+former_name = "unrecorded_1"
+installation_date = "2021-08-13" # data start
+decommission_date = "2022-06-20" # see next entry
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "unrecorded"
 serial_number = "NA"
-source_file = "NEM_2022.pdf"
-parsing_confidence = "installation_review_required; decommission_review_required"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
 
 [[sensor]]
-name = "instrument_1b"
-installation_date = "2024-07-01" # year-wise diagnostic split; review required
-decommission_date = "2025-07-01" # year-wise diagnostic split; review required
-instrument_type = "NA"
+# Split on 2023-07-01 removed: Workbook 2024: sensors still 2022.
+name = "lufft_2022_2024"
+former_name = "instrument_1"
+installation_date = "2022-06-20" # was 2022-07-01
+decommission_date = "2024-05-16" # see next entry
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "NEM_2022.pdf"
-parsing_confidence = "installation_review_required; decommission_review_required"
+source_file = "resources/Station and Instrument Status.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: status sheet"
 
 [[sensor]]
-name = "instrument_1c"
-installation_date = "2025-07-01" # year-wise diagnostic split; review required
-decommission_date = "2026-07-01"
-instrument_type = "NA"
+# Split on 2025-07-01 removed: Status sheet: sensors still 2024 at the 2025-06-13 visit.
+name = "vaisala_2024_2026"
+former_name = "instrument_1b"
+installation_date = "2024-05-16" # was 2024-07-01
+decommission_date = "2026-06-05" # see next entry
+instrument_type = "Vaisala"
+instrument_model = "HMP155E"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "NEM_2022.pdf"
-parsing_confidence = "installation_review_required; decommission_reviewed"
+source_file = "resources/Station and Instrument Status.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: status sheet, confirmed in review 2026-12-14. Vaisala installed. Vaisala installation"
 
 [[sensor]]
-name = "instrument_2"
-installation_date = "2026-07-01"
+name = "lufft_2026_now"
+former_name = "instrument_2"
+installation_date = "2026-06-05" # was 2026-07-01
 decommission_date = "NA"
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "arrival"
-source_file = "NEM_2026.pdf"
-parsing_confidence = "reviewed"
+source_file = "maintenance sheets/NEM_2026.pdf; resources/Station and Instrument Status.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: maintenance sheet + status"

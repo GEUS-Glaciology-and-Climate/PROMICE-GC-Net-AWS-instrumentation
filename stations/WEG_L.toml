@@ -20,15 +20,36 @@
 #
 # The period remains open-ended because the end of the available
 # CSV record does not establish physical sensor decommissioning.
-
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - added 2023-07-01 (high)
 
 [[sensor]]
-name = "instrument_1" #  CSV data-start boundary only.
+name = "lufft_2022_2023"
+former_name = "instrument_1"
 # Exact physical RH installation date not verified.
 installation_date = "2022-08-14"
-# No verified physical RH decommission date.
-decommission_date = "NA"
-instrument_type = "NA"
+decommission_date = "2023-07-01" # see next entry
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "WEG_L_hour.csv"
 parsing_confidence = "csv_data_start_reviewed"
+
+[[sensor]]
+name = "lufft_2023_now"
+former_name = "documented_2023-07-01"
+installation_date = "2023-07-01"
+# No verified physical RH decommission date.
+decommission_date = "NA"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx"
+parsing_confidence = "high_documented_change_day_assumed"
+boundary_reason = "Install year in Equipment fieldwork.xlsx; no visit day on record. Lufft year 2023, station dates from 2022. Only the year is known, 1 July is a placeholder"

@@ -21,13 +21,24 @@
 #
 # Therefore, the 2025 visits do not introduce a new RH/T boundary.
 
+# rh_recalibration = false: the humidity of this instrument is not recalibrated. In the
+# humidity recalibration (PROMICE-AWS-diagnostic/rh_recalibration_fit.py) the upper envelope of
+# the humidity against air temperature is brought to 100 % wrt ice. Here the envelope lies at
+# 90-97 % with no sharp upper limit, and bringing it to 100 % lifts much of the data above
+# saturation, so the instrument is taken as not biased. Remove the line to allow a fit.
+
 [[sensor]]
-name = "instrument_1"
+name = "lufft_2022_now"
+former_name = "instrument_1"
 station_id = "ZAC_Lv3"
 installation_date = "2022-04-20" #  CSV data-start boundary only
 decommission_date = "NA"
-instrument_type = "Temperature/humidity assembly"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
+rh_recalibration = false # no sharp saturation edge
 source_file = "ZAC_Lv3_hour.csv; maintenance sheets/ZAC_Lv3_2025.docx"
 parsing_confidence = " no_verified_2025_RH_replacement"
 boundary_reason = "The available Level-2 record begins on 2022-04-20. Maintenance occurred on 16 and 29 April 2025, but the RH/T and HygroClip assemblies were not replaced."

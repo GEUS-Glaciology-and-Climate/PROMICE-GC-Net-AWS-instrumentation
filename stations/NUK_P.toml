@@ -13,10 +13,14 @@
 # replacement boundary was included in the reviewed batch.
 
 [[sensor]]
-name = "instrument_1"
+name = "unknown_2024_now"
+former_name = "instrument_1"
 installation_date = "2024-11-06" # CSV data-start boundary only
 decommission_date = "NA"
 instrument_type = "NA"
+instrument_model = "NA"
+instrument_type_source = "logger unknown"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "NUK_P_hour.csv"
 parsing_confidence = "csv_data_start_only_reviewed"

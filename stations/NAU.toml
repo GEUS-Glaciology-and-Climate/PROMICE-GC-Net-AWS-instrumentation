@@ -20,9 +20,29 @@
 # 2026:
 # Maintenance record reviewed.
 # No additional confirmed RH/T replacement boundary introduced.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2022-09-01
 
 [[sensor]]
-name = "instrument_1"
+# Split on 2022-09-01 removed: Workbook 2023: sensors still 2021.
+name = "lufft_2021_2023"
+former_name = "unrecorded_1"
+installation_date = "2021-08-17" # data start
+decommission_date = "2023-06-18" # start of the next recorded period
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "lufft_2023_2025"
+former_name = "instrument_1"
 
 # Source: NAU_2023.jpg / NAU_2023_2.jpg /
 # NAU_2023_3.jpg / NAU_2023_4.jpg
@@ -35,14 +55,17 @@ installation_date = "2023-06-18"
 # RH/T replacement activity documented.
 decommission_date = "2025-05-10"
 
-instrument_type = "Temperature/humidity assembly"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/NAU_2023.jpg; maintenance sheets/NAU_2023_2.jpg; maintenance sheets/NAU_2023_3.jpg; maintenance sheets/NAU_2023_4.jpg; maintenance sheets/NAU_2025.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"
 
-
 [[sensor]]
-name = "instrument_2"
+name = "vaisala_2025_now"
+former_name = "instrument_2"
 
 # Source: NAU_2025.pdf
 # Date: 10/05/2025
@@ -54,6 +77,9 @@ installation_date = "2025-05-10"
 decommission_date = "NA"
 
 instrument_type = "Vaisala"
+instrument_model = "HMP155E"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/NAU_2025.pdf; maintenance sheets/NAU_2026.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"

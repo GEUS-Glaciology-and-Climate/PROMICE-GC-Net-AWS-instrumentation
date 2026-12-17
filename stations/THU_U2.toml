@@ -23,16 +23,83 @@
 
 
 [[sensor]]
-name = "instrument_1"
+name = "hygroclip_2018_2019"
+former_name = "instrument_1"
 
 # CSV data-start boundary only.
 # Exact physical RH installation date not verified.
 installation_date = "2018-05-22"
 
 # No verified physical RH decommission date.
-decommission_date = "NA"
+decommission_date = "2019-05-22" # see next entry (guessed split, 2026-12-15)
 
-instrument_type = "NA"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "THU_U2_hour.csv"
 parsing_confidence = "csv_data_start_reviewed"
+
+# Splits added 2026-12-15 on the user's instruction ("THU_U2 needs splits between 2018 and now, guess the dates").
+# Nothing records a humidity change at THU_U2 after the 2018-05-22 installation, and no visit is logged between 2018-05-22 and the 2024-05-11 take-down.
+# The workbook marks the HygroClip blue (replacement planned) in 2021, 2022 and 2023 (visit planned "1 jul" in 2021; Rotronics assembly still 2017).
+# The dates below are LOW-confidence guesses placed on likely visit days, not documented visits. The 2019 split was added after the user confirmed a 2019 visit; no 2020 split because there was no visit in 2020.
+[[sensor]]
+# Added 2026-12-15: the user says THU_U2 was visited in 2019 (and not in 2020). No date is recorded anywhere (no logged visit, no 2019 sheet, no date in the 2019 workbook tab); 2019-05-22 is assumed, one year after the 2018-05-22 installation. Day assumed.
+name = "hygroclip_2019_2021"
+former_name = "guessed_2019-05-22"
+installation_date = "2019-05-22" # day assumed
+decommission_date = "2021-07-01" # see next entry; no split in 2020 (no visit)
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "guessed"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; user statement 2026-12-15"
+parsing_confidence = "low_guessed_replacement_date"
+boundary_reason = "Visit in 2019 stated by the user; date assumed (one year after the 2018 installation); the 2019 workbook tab marks the HygroClip blue (replacement planned)"
+
+[[sensor]]
+name = "hygroclip_2021_2022"
+former_name = "guessed_2021-07-01"
+installation_date = "2021-07-01" # guessed replacement date
+decommission_date = "2022-05-17"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "guessed"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/Station and Instrument Status.xlsx; user decision 2026-12-15"
+parsing_confidence = "low_guessed_replacement_date"
+boundary_reason = "Guessed: 2021 workbook sheet plans the visit on 1 July and marks the HygroClip blue; no record on site"
+
+[[sensor]]
+name = "hygroclip_2022_2023"
+former_name = "guessed_2022-05-17"
+installation_date = "2022-05-17" # guessed replacement date
+decommission_date = "2023-06-01"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "guessed"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/Station and Instrument Status.xlsx; user decision 2026-12-15"
+parsing_confidence = "low_guessed_replacement_date"
+boundary_reason = "Guessed: day after the THU_L2 installation trip of 2022-05-16; 2022 workbook marks the HygroClip blue; no record on site"
+
+[[sensor]]
+name = "hygroclip_2023_2024"
+former_name = "guessed_2023-06-01"
+installation_date = "2023-06-01" # guessed replacement date
+decommission_date = "2024-05-11"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "guessed"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/Station and Instrument Status.xlsx; user decision 2026-12-15"
+parsing_confidence = "low_guessed_replacement_date"
+boundary_reason = "Guessed: day after the THU_L2 visit of 2023-05-31; 2023 workbook marks the HygroClip blue; no record on site"
+
+# v2 station taken down on 2024-05-11 (Station and Instrument Status.xlsx / PROMICE_maintenance.xlsx); open end date closed on 2026-12-15 (decision of 2026-12-15). Any v3 sensor belongs in THU_U2v3.toml.

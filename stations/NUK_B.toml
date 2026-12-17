@@ -15,10 +15,14 @@
 # Replaced = Y
 
 [[sensor]]
-name = "instrument_1"
+name = "unknown_2023_now"
+former_name = "instrument_1"
 installation_date = "2023-10-02"
 decommission_date = "NA"
-instrument_type = "Temperature/humidity assembly"
+instrument_type = "NA"
+instrument_model = "NA"
+instrument_type_source = "logger unknown (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/NUK_B_2023.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"

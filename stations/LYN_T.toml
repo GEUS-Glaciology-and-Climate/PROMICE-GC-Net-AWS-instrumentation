@@ -1,86 +1,50 @@
-# LYN_T diagnostic RH instrument periods
+# LYN_T relative-humidity instrument periods
 #
-# IMPORTANT:
-# All dates below are analytical year-wise diagnostic boundaries only.
-# They are not verified physical RH instrument-change dates.
-
+# Rewritten 2026-12-15 on the user's instruction (old version: yearly 1 January boundaries).
+# - The first period starts at the installation date 2021-09-01, not 2018-01-01.
+# - The split of 2020-01-01 was removed (no instrument change in 2020).
+# - Yearly 1 January boundaries were moved to plausible late-summer visit dates. Dates marked "day assumed" are guesses (20 August),
+#   not documented visit dates. No maintenance sheet exists for LYN_T.
+# - These are NOT verified physical instrument-change dates; review required.
+#
 [[sensor]]
-name = "instrument_1"
-installation_date = "2018-01-01" # diagnostic start; exact RH installation date not verified
-decommission_date = "2019-01-01" # year-wise diagnostic boundary; physical instrument change not verified
+name = "unknown_2021_2022"
+former_name = "instrument_1"
+installation_date = "2021-09-01"
+decommission_date = "2022-08-27"
 instrument_type = "NA"
+instrument_model = "NA"
+instrument_type_source = "logger unknown"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "aws-l0/tx/LYN_T_300234066313290_1.txt; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_guessed_date"
+boundary_reason = "Installation 2021-09-01 (PROMICE_maintenance.xlsx and first transmitted record). The 2018 to 2020 boundaries were removed: the station did not exist"
 
 [[sensor]]
-name = "instrument_1a"
-installation_date = "2019-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2020-01-01" # year-wise diagnostic boundary; physical instrument change not verified
+name = "unknown_2022_2023"
+former_name = "instrument_2"
+installation_date = "2022-08-27"
+decommission_date = "2023-08-20"
 instrument_type = "NA"
+instrument_model = "NA"
+instrument_type_source = "logger unknown"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "aws-l0/tx/LYN_T_300234066313290_1.txt; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_guessed_date"
+boundary_reason = "Day assumed: same late-summer visit as LYN_L (tilt jump 2022-08-27); replaces the 2022-01-01 boundary"
 
 [[sensor]]
-name = "instrument_1b"
-installation_date = "2020-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2021-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
-
-[[sensor]]
-name = "instrument_1c"
-installation_date = "2021-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2022-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
-
-[[sensor]]
-name = "instrument_1d"
-installation_date = "2022-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2023-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
-
-[[sensor]]
-name = "instrument_1e"
-installation_date = "2023-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2024-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
-
-[[sensor]]
-name = "instrument_1f"
-installation_date = "2024-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2025-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
-
-[[sensor]]
-name = "instrument_1g"
-installation_date = "2025-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-decommission_date = "2026-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
-serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
-
-[[sensor]]
-name = "instrument_1h"
-installation_date = "2026-01-01" # year-wise diagnostic boundary; physical instrument change not verified
+name = "unknown_2023_now"
+former_name = "instrument_3"
+installation_date = "2023-08-20"
 decommission_date = "NA"
 instrument_type = "NA"
+instrument_model = "NA"
+instrument_type_source = "logger unknown"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "LYN_T_hour.csv"
-parsing_confidence = "diagnostic_boundary_not_physically_verified"
+source_file = "aws-l0/tx/LYN_T_300234066313290_1.txt; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "low_guessed_date"
+boundary_reason = "Day assumed: same late-summer visit as LYN_L; replaces the 2023-01-01 boundary. Data end 2024-04-19 (last valid date); 2024 and later boundaries removed"

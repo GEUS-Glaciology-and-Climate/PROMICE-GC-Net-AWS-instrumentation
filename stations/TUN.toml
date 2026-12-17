@@ -1,7 +1,13 @@
 # First-draft instrument database for TUN
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - removed split 2023-12-20
+#  - moved 2026-06-11 -> 2026-06-19
 
 [[sensor]]
-name = "instrument_1"
+name = "lufft_2022_2023"
+former_name = "instrument_1"
 
 # Source: TUN_2022.pdf
 # Date: 27/5-2022
@@ -13,14 +19,19 @@ installation_date = "2022-05-27"
 # Upper and lower T/RH assemblies replaced.
 decommission_date = "2023-06-20"
 
-instrument_type = "Temperature/humidity assembly"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/TUN_2022.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"
 
 
 [[sensor]]
-name = "instrument_2"
+# Split on 2023-12-20 removed: No visit between June 2023 and June 2024.
+name = "lufft_2023_2024"
+former_name = "instrument_2"
 
 # Source: TUN_2023.jpg / TUN_2023_2.jpg
 # Date: 20-06-2023
@@ -28,57 +39,49 @@ name = "instrument_2"
 # Lower T/RH assembly: Shipped = Y, Replaced = Y
 installation_date = "2023-06-20"
 
-decommission_date = "2023-12-20" # inferred from overlapping RH/T cloud structures; review required
+decommission_date = "2024-06-20" # inferred from overlapping RH/T cloud structures; review required
 
-instrument_type = "Temperature/humidity assembly"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/TUN_2023.jpg; maintenance sheets/TUN_2023_2.jpg; maintenance sheets/TUN_2023_3.jpg; maintenance sheets/TUN_2023_4.jpg"
 parsing_confidence = "installation_exact_maintenance_sheet_date; decommission_review_required"
 
-[[sensor]]
-name = "instrument_2"
-
-# Source: TUN_2023.jpg / TUN_2023_2.jpg
-# Date: 20-06-2023
-# Upper T/RH assembly: Shipped = Y, Replaced = Y
-# Lower T/RH assembly: Shipped = Y, Replaced = Y
-installation_date = "2023-12-20"  # inferred from overlapping RH/T cloud structures; review required
-
-decommission_date = "2024-06-20" # inferred from overlapping RH/T cloud structures; review required
-
-instrument_type = "Temperature/humidity assembly"
-serial_number = "NA"
-source_file = "maintenance sheets/TUN_2023.jpg; maintenance sheets/TUN_2023_2.jpg; maintenance sheets/TUN_2023_3.jpg; maintenance sheets/TUN_2023_4.jpg"
-parsing_confidence = "installation_review_required; decommission_review_required"
-
 
 [[sensor]]
-name = "instrument_3"
+name = "lufft_2024_2026"
+former_name = "instrument_3"
 
 # Source: TUN_2023.jpg / TUN_2023_2.jpg
 # Date: 20-06-2023
 # Upper T/RH assembly: Shipped = Y, Replaced = Y
 # Lower T/RH assembly: Shipped = Y, Replaced = Y
 installation_date = "2024-06-20"
-decommission_date = "2026-06-11"
+decommission_date = "2026-06-19" # see next entry
 
-instrument_type = "Temperature/humidity assembly"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/TUN_2023.jpg; maintenance sheets/TUN_2023_2.jpg; maintenance sheets/TUN_2023_3.jpg; maintenance sheets/TUN_2023_4.jpg"
 parsing_confidence = "exact_maintenance_sheet_date"
 
 
 [[sensor]]
-name = "instrument_4"
-
-# Source: TUN_2026.pdf
-# Date: 11 June 2026
-# Station hardware records Vaisala upper and lower replacement activity.
-installation_date = "2026-06-11"
+name = "vaisala_2026_now"
+former_name = "instrument_4"
+installation_date = "2026-06-19" # was 2026-06-11
 
 decommission_date = "NA"
 
 instrument_type = "Vaisala"
+instrument_model = "HMP155E"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
-source_file = "maintenance sheets/TUN_2026.pdf"
-parsing_confidence = "exact_maintenance_sheet_date"
+source_file = "maintenance sheets/TUN_2026.pdf; resources/Station and Instrument Status.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: maintenance sheet + status. Applies to the lower level only"

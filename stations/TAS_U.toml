@@ -5,11 +5,114 @@
 #
 # The station was taken down on 2015-08-13.
 
+# 2012-05-04 visit: HygroClip cell green: functional in Excel, so no instrument change then.
+#
+# Visits with nothing recorded about the probe (approach decided 2026-12-14):
+# - HygroClip cell blue, orange or red in Equipment fieldwork.xlsx (replacement planned):
+#   counted as an instrument change, LOW confidence, not confirmed by a maintenance record.
+# - HygroClip cell green (functional): instrument kept unchanged.
+# - Visits in 2011 or earlier: not turned into instrument changes.
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - added 2012-09-05 (medium)
+#  - added 2013-08-29 (high)
+#  - added 2014-08-03 (high)
+
 [[sensor]]
-name = "instrument_1"
+name = "hygroclip_2008_2009"
+former_name = "unrecorded_1"
+installation_date = "2008-03-11" # data start
+decommission_date = "2009-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2009_2010"
+former_name = "unrecorded_2"
+installation_date = "2009-09-01" # analytical yearly boundary
+decommission_date = "2010-09-01" # analytical yearly boundary
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2010_2011"
+former_name = "unrecorded_3"
+installation_date = "2010-09-01" # analytical yearly boundary
+decommission_date = "2011-08-10" # start of the next recorded period
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "unrecorded"
+serial_number = "NA"
+source_file = "NA"
+date_confidence = "data_coverage_only"
+boundary_reason = "No maintenance record. Entry added so that all station data have an instrument period; its boundaries are analytical, not verified physical sensor replacements"
+
+[[sensor]]
+name = "hygroclip_2011_2012"
+former_name = "instrument_1"
 installation_date = "2011-08-10"
-decommission_date = "2015-08-13"
-instrument_type = "Rotronic/HygroClip"
-serial_number = "5502517"
+decommission_date = "2012-09-05" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
+serial_number = "NA"
 source_file = "TAS_U_hour.csv; maintenance sheets/TAS_U_2014.pdf; maintenance sheets/TAS_U_2015.pdf"
 parsing_confidence = "csv_data_start_reviewed; exact_decommission_date"
+
+[[sensor]]
+name = "hygroclip_2012_2013"
+former_name = "documented_2012-09-05"
+installation_date = "2012-09-05"
+decommission_date = "2013-08-29" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/PROMICE_maintenance.xlsx"
+parsing_confidence = "medium_documented_change"
+boundary_reason = "Install year in Equipment fieldwork.xlsx, day taken from the visit log. two 2012 visits (05-04, 09-05)"
+
+[[sensor]]
+# Sheet TAS_U_2014: the HygroClip removed on 2014-08-03 had serial 51382185.
+name = "hygroclip_2013_2014"
+former_name = "documented_2013-08-29"
+installation_date = "2013-08-29"
+decommission_date = "2014-08-03" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "maintenance sheets/TAS_U_2013.docx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: sheet TAS_U_2013"
+
+[[sensor]]
+name = "hygroclip_2014_2015"
+former_name = "documented_2014-08-03"
+installation_date = "2014-08-03"
+decommission_date = "2015-08-13"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "recorded"
+documentation_status = "documented"
+serial_number = "5502517" # sheet TAS_U_2014 shows one more digit after this
+source_file = "maintenance sheets/TAS_U_2014.pdf"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: sheet TAS_U_2014"

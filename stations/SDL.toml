@@ -38,14 +38,17 @@
 # Lufft lower: Replace = Yes
 
 [[sensor]]
-name = "instrument_1"
+name = "lufft_2021_2023"
+former_name = "instrument_1"
 
 # The reviewed 2021 documentation does not provide a reliably readable
 # exact RH installation date.
 #
 # The 14 June date in SDL_2021_2.pdf belongs to 2022, not 2021.
 # Therefore, the existing filename-year fallback is retained.
-installation_date = "2021-07-01"
+# 2026-12-15: merged with the 2-week "unrecorded_1" period (2021-06-14 to 2021-07-01) to remove the double split in 2021.
+# 2021-07-01 was only the file-name year, not a visit date; the data start on 2021-06-14.
+installation_date = "2021-06-14" # data start; was 2021-07-01
 
 # Source: SDL_2023.pdf / SDL_2023_2.pdf
 # Date: 15 JUN 2023
@@ -53,14 +56,18 @@ installation_date = "2021-07-01"
 # Lower T/RH assembly: Replaced = Y
 decommission_date = "2023-06-15"
 
-instrument_type = "Temperature/humidity assembly"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/SDL_2021.pdf; maintenance sheets/SDL_2021_2.pdf; maintenance sheets/SDL_2022.pdf"
 parsing_confidence = "installation_filename_year_only_review_required; exact_decommission_date"
 
 
 [[sensor]]
-name = "instrument_2"
+name = "lufft_2023_2024"
+former_name = "instrument_2"
 
 # Source: SDL_2023.pdf / SDL_2023_2.pdf
 # Date: 15 JUN 2023
@@ -74,14 +81,18 @@ installation_date = "2023-06-15"
 # Lower T/RH assembly: Shipped = Y, Replaced = Y
 decommission_date = "2024-05-24"
 
-instrument_type = "Temperature/humidity assembly"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it (recorded only as 'Temperature/humidity assembly')"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/SDL_2023.pdf; maintenance sheets/SDL_2023_2.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"
 
 
 [[sensor]]
-name = "instrument_3"
+name = "lufft_2024_2025"
+former_name = "instrument_3"
 
 # Source: SDL_2024.pdf
 # Date: 24/5-2024
@@ -94,14 +105,18 @@ installation_date = "2024-05-24"
 # Lower T/RH assembly: Y (Lufft), Replaced = Y
 decommission_date = "2025-05-20"
 
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/SDL_2024.pdf"
 parsing_confidence = "exact_maintenance_sheet_date"
 
 
 [[sensor]]
-name = "instrument_4"
+name = "lufft_2025_2026"
+former_name = "instrument_4"
 
 # Source: SDL_2025.pdf / SDL_2025_2.jpg / SDL_2025_3.jpg
 # Date: 20 May 2025
@@ -115,14 +130,18 @@ installation_date = "2025-05-20"
 # Lufft lower: Replace = Yes
 decommission_date = "2026-05-07"
 
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/SDL_2025.pdf; maintenance sheets/SDL_2025_2.jpg; maintenance sheets/SDL_2025_3.jpg"
 parsing_confidence = "exact_maintenance_sheet_date"
 
 
 [[sensor]]
-name = "instrument_5"
+name = "lufft_2026_now"
+former_name = "instrument_5"
 
 # Source: SDL_2026.docx
 # Date: 07-05-2026
@@ -133,7 +152,10 @@ installation_date = "2026-05-07"
 # No later confirmed SDL RH/T replacement record reviewed.
 decommission_date = "NA"
 
-instrument_type = "Lufft"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "recorded"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "maintenance sheets/SDL_2026.docx"
 parsing_confidence = "exact_maintenance_sheet_date"

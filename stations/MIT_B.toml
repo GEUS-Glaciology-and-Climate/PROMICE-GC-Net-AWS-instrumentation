@@ -12,28 +12,40 @@
 # These boundaries are not verified physical RH sensor changes.
 
 [[sensor]]
-name = "instrument_1"
+name = "lufft_2024_2025"
+former_name = "instrument_1"
 installation_date = "2024-01-01" # diagnostic start; exact MIT_B RH installation date not verified
 decommission_date = "2025-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "MIT_B_hour.csv"
 parsing_confidence = "diagnostic_boundary_not_physically_verified"
 
 [[sensor]]
-name = "instrument_1a"
+name = "lufft_2025_2026"
+former_name = "instrument_1a"
 installation_date = "2025-01-01" # year-wise diagnostic boundary; physical instrument change not verified
 decommission_date = "2026-01-01" # year-wise diagnostic boundary; physical instrument change not verified
-instrument_type = "NA"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "MIT_B_hour.csv"
 parsing_confidence = "diagnostic_boundary_not_physically_verified"
 
 [[sensor]]
-name = "instrument_1b"
+name = "lufft_2026_now"
+former_name = "instrument_1b"
 installation_date = "2026-01-01" # year-wise diagnostic boundary; physical instrument change not verified
 decommission_date = "NA"
-instrument_type = "NA"
+instrument_type = "OTT Lufft"
+instrument_model = "WS401"
+instrument_type_source = "inferred from logger CR1000X, no Vaisala recorded before it"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "MIT_B_hour.csv"
 parsing_confidence = "diagnostic_boundary_not_physically_verified"

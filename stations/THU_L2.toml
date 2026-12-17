@@ -20,19 +20,56 @@
 #
 # The period remains open-ended because the end of the available
 # CSV record does not establish physical sensor decommissioning.
-
+#
+# Changes applied 2026-12-14 from the documentation review (humidity_toml_review.md).
+# Where older notes in this file disagree, these are the newer reading:
+#  - added 2024-05-10 (high)
+#  - added 2023-05-31 (user decision, 2026-12-15)
 
 [[sensor]]
-name = "instrument_1"
+name = "hygroclip_2022_2023"
+former_name = "instrument_1"
 
 # CSV data-start boundary only.
 # Exact physical RH installation date not verified.
 installation_date = "2022-05-16"
+decommission_date = "2023-05-31" # see next entry
 
-# No verified physical RH decommission date.
-decommission_date = "NA"
-
-instrument_type = "NA"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "recorded"
 serial_number = "NA"
 source_file = "THU_L2_hour.csv"
 parsing_confidence = "csv_data_start_reviewed"
+
+[[sensor]]
+# Added 2026-12-15 (user decision): a split in 2023. The 2023-05-31 visit is in the status sheet; the sheet THU_L2_2023.pdf has the Replaced column blank, which does not rule out a change.
+name = "hygroclip_2023_2024"
+former_name = "documented_2023-05-31"
+installation_date = "2023-05-31"
+decommission_date = "2024-05-10" # see next entry
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "maintenance sheets/THU_L2_2023.pdf; resources/Station and Instrument Status.xlsx; user decision 2026-12-15"
+parsing_confidence = "user_stated_new_instrument"
+boundary_reason = "Change in 2023 stated by the user on 2026-12-15; visit date from the status sheet"
+
+[[sensor]]
+name = "hygroclip_2024_now"
+former_name = "documented_2024-05-10"
+installation_date = "2024-05-10"
+
+# No verified physical RH decommission date.
+decommission_date = "NA"
+instrument_type = "Rotronic HygroClip"
+instrument_model = "HC2A-S3 or HC2"
+instrument_type_source = "inferred from logger CR1000"
+documentation_status = "documented"
+serial_number = "NA"
+source_file = "resources/Equipment fieldwork.xlsx; resources/Station and Instrument Status.xlsx"
+parsing_confidence = "high_documented_change"
+boundary_reason = "Documented by: status sheet + workbook"
